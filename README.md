@@ -21,12 +21,19 @@ This is a personal fan-made mod project by MonyX. It draws Khmer translations ov
 
 The mod source is licensed under the MIT License in `LICENSE`. The font remains under its included SIL Open Font License notice.
 
-## Install
+## Choose how to use the project
 
-1. Install ViceHook using its own instructions. This project does not redistribute ViceHook files.
-2. Copy the contents of `mod/KhmerSubs/` into `Vodka Launcher\mods\scripts\KhmerSubs\`.
-3. Build or provide your own `khmer_*.tsv` files and place them in that same folder.
-4. Start the game through VODKA Launcher and turn subtitles on in the game settings.
+### Option 1: Install the ready-to-use mod package
+
+Download `KhmerSubs-v1.0-beta.zip` from the v1.0 Beta release assets. Extract it and copy the included `KhmerSubs` folder into `Vodka Launcher\mods\scripts\`. Install ViceHook separately using its own instructions; this project does not redistribute ViceHook files.
+
+The install package contains the Lua mod, settings, and font. Translation tables are not bundled, so translated lines appear only after you add your own `khmer_*.tsv` files to `Vodka Launcher\mods\scripts\KhmerSubs\`.
+
+### Option 2: Download and modify the source
+
+Download the repository source ZIP from the release or clone this repository. The editable project is under `mod/KhmerSubs/`; `tools/build-local-data.ps1` builds local TSV files from your private translation memory. The mod source is MIT licensed; the font has its own SIL Open Font License notice. Review the file licenses before redistributing a modified package.
+
+After either option, start the game through VODKA Launcher and enable subtitles in the game settings.
 
 The mod displays a `KhmerSubs ready: N Khmer lines` message after loading. `PAGE UP` toggles the overlay. The `END` key toggles the missing-line catcher. See the source comments and the project handover for detailed development notes.
 
@@ -50,4 +57,4 @@ Review the generated TSV files before copying them into the mod folder. Do not c
 
 ## Version
 
-**v1.0-beta** is the first public beta of the mod code and overlay. Translation tables are intentionally kept out of the public release.
+**v1.0-beta** is the first public beta. The release provides two choices: a ready-to-install mod ZIP and the editable source code. Translation tables and private translation memory are intentionally kept out of both downloads.
