@@ -1,0 +1,26 @@
+# Personal translations and extracted game text
+translation_memory*.csv
+english*.csv
+queue*.csv
+story_export/
+extra_export/
+backups/
+tm/
+chunks/
+mod_tech/
+*.rpf
+*.ids
+*.imported
+*.imported-missing
+
+# Generated/local translation data and runtime captures
+local-build/
+release-assets/
+mod/KhmerSubs/khmer_*.tsv
+mod/KhmerSubs/caught*.txt
+mod/KhmerSubs/*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
