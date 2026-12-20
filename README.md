@@ -6,7 +6,7 @@ This is a free, open-source fan-made mod by MonyX. It draws Khmer translations o
 
 ## Why I made it
 
-This project is inspired by Noobie GMK, whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
+This project is inspired by [Noobie GMK](https://www.noobiegmksite.com), whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
 
 ## Compatibility
 
@@ -38,11 +38,11 @@ The mod source is licensed under the MIT License in `LICENSE`, so others can use
 
 ## Choose how to use the project
 
-### Option 1: Install the ready-to-use mod package
+### Option 1: Install the mod files (translation TSVs required)
 
 Download `KhmerSubs-v1.1.0-beta.1.zip` from the v1.1 Beta release assets. Extract it and copy the included `KhmerSubs` folder into `Vodka Launcher\mods\scripts\`. Install ViceHook separately using its own instructions; this project does not redistribute ViceHook files.
 
-The install package contains the Lua mod, settings, and font. Translation tables are not bundled, so translated lines appear only after you add your own `khmer_*.tsv` files to `Vodka Launcher\mods\scripts\KhmerSubs\`.
+The public ZIP contains the Lua mod, settings, and font, but no translation tables. You must add `khmer_*.tsv` files to `Vodka Launcher\mods\scripts\KhmerSubs\` before Khmer translations appear. Without those files, the mod has no English-to-Khmer line mappings to display. The font is already included; it is not a substitute for the TSV files.
 
 ### Option 2: Download and modify the source
 
