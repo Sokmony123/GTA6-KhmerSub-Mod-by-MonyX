@@ -2,7 +2,11 @@
 
 **Version 1.0 Beta** · English subtitle overlay in Khmer for GTA VI
 
-This is a personal fan-made mod project by MonyX. It draws Khmer translations over the game's English subtitle text because the tested game font does not render Khmer glyphs correctly.
+This is a free, open-source fan-made mod by MonyX. It draws Khmer translations over the game's English subtitle text because the tested game font does not render Khmer glyphs correctly.
+
+## Why I made it
+
+This project is inspired by [Noobie GMK](https://www.youtube.com/@noobiegmk), whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
 
 ## Compatibility
 
@@ -19,7 +23,14 @@ This is a personal fan-made mod project by MonyX. It draws Khmer translations ov
 
 **The repository does not include game archives, extracted game text, translation tables, or MonyX's translation memory.** The Lua mod needs local `khmer_1.tsv`, `khmer_2.tsv`, and later files containing `English<TAB>Khmer` pairs to display translated lines. The build tool creates those from a CSV you already have permission to use.
 
-The mod source is licensed under the MIT License in `LICENSE`. The font remains under its included SIL Open Font License notice.
+The mod source is licensed under the MIT License in `LICENSE`, so others can use, modify, and share the source under that license. The font remains under its included SIL Open Font License notice. The install ZIP and source are free to download.
+
+## Translation status and limits
+
+- **Translation progress:** 96,902 of 268,035 unique English source lines have a completed Khmer entry (**36.2%**), checked 2026-12-20. Repeated lines count once; the number changes as translation continues.
+- **Translation model:** this beta was translated with Gemini's free-tier model. It is a community test version, not a professionally reviewed translation.
+- **Language quality:** much of the dialogue uses Khmer slang and casual speech. The meaning is generally understandable, but some slang, tone, pronouns, jokes, and phrasing may be awkward or inaccurate. Corrections and better Khmer translations are welcome.
+- **Future work:** a voice mod is a possible later project; it is not included in v1.0 Beta.
 
 ## Choose how to use the project
 
@@ -57,4 +68,4 @@ Review the generated TSV files before copying them into the mod folder. Do not c
 
 ## Version
 
-**v1.0-beta** is the first public beta. The release provides two choices: a ready-to-install mod ZIP and the editable source code. Translation tables and private translation memory are intentionally kept out of both downloads.
+**v1.0-beta** is the first public beta. The release provides two free choices: a ready-to-install mod ZIP and the editable open-source code. Translation tables and private translation memory are intentionally kept out of both downloads.
