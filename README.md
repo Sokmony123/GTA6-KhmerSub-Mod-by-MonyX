@@ -1,12 +1,12 @@
 # Gta 6 KhmerSub - Mod by MonyX
 
-**Version 1.0 Beta** · English subtitle overlay in Khmer for GTA VI
+**Version 1.1 Beta** · English subtitle overlay in Khmer for GTA VI
 
 This is a free, open-source fan-made mod by MonyX. It draws Khmer translations over the game's English subtitle text because the tested game font does not render Khmer glyphs correctly.
 
 ## Why I made it
 
-This project is inspired by [Noobie GMK](https://www.youtube.com/@noobiegmk), whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
+This project is inspired by Noobie GMK, whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
 
 ## Compatibility
 
@@ -27,16 +27,20 @@ The mod source is licensed under the MIT License in `LICENSE`, so others can use
 
 ## Translation status and limits
 
-- **Translation progress:** 96,902 of 268,035 unique English source lines have a completed Khmer entry (**36.2%**), checked 2026-12-20. Repeated lines count once; the number changes as translation continues.
+- **Main worksheet:** 150,009 of 323,915 rows translated (**46.31%**), checked 2026-12-20.
+- **Minigame worksheet:** 95 of 1,769 rows translated (**5.37%**), checked 2026-12-20.
+- **Mission dialogue import:** completed through chunk 1201; chunk 1201 contains 300/300 imported lines. All 133 chunks in this import are complete. This does not mean the full game text corpus is finished.
+- **Local game data:** the current install reports 185,663 Khmer lines across eight TSV files. Translation tables remain private and are not included in this public release.
+- **Review status:** the latest import reports zero rows flagged for review.
 - **Translation model:** this beta was translated with Gemini's free-tier model. It is a community test version, not a professionally reviewed translation.
 - **Language quality:** much of the dialogue uses Khmer slang and casual speech. The meaning is generally understandable, but some slang, tone, pronouns, jokes, and phrasing may be awkward or inaccurate. Corrections and better Khmer translations are welcome.
-- **Future work:** a voice mod is a possible later project; it is not included in v1.0 Beta.
+- **Future work:** a voice mod is a possible later project; it is not included in v1.1 Beta.
 
 ## Choose how to use the project
 
 ### Option 1: Install the ready-to-use mod package
 
-Download `KhmerSubs-v1.0-beta.zip` from the v1.0 Beta release assets. Extract it and copy the included `KhmerSubs` folder into `Vodka Launcher\mods\scripts\`. Install ViceHook separately using its own instructions; this project does not redistribute ViceHook files.
+Download `KhmerSubs-v1.1.0-beta.1.zip` from the v1.1 Beta release assets. Extract it and copy the included `KhmerSubs` folder into `Vodka Launcher\mods\scripts\`. Install ViceHook separately using its own instructions; this project does not redistribute ViceHook files.
 
 The install package contains the Lua mod, settings, and font. Translation tables are not bundled, so translated lines appear only after you add your own `khmer_*.tsv` files to `Vodka Launcher\mods\scripts\KhmerSubs\`.
 
@@ -68,4 +72,4 @@ Review the generated TSV files before copying them into the mod folder. Do not c
 
 ## Version
 
-**v1.0-beta** is the first public beta. The release provides two free choices: a ready-to-install mod ZIP and the editable open-source code. Translation tables and private translation memory are intentionally kept out of both downloads.
+**v1.1.0-beta.1** is the second public beta. The release provides two free choices: a ready-to-install mod ZIP and the editable open-source code. Translation tables and private translation memory are intentionally kept out of both downloads.
