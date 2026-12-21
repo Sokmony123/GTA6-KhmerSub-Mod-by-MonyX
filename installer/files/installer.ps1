@@ -1,0 +1,148 @@
+﻿#  GTA VI Khmer fan translation V2 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+#  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
+#  Vodka Launcher "mods" folder (the same way any vicerpf mod is installed).
+param([ValidateSet("install", "uninstall", "buildonly")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup)
+$ErrorActionPreference = "Stop"
+$Files = $PSScriptRoot
+$Root  = Split-Path $Files -Parent
+$V     = Join-Path $Files "vicerpf\vicerpf.exe"
+$Log   = Join-Path $Root "install_log.txt"
+$Saved = Join-Path $Files "paths.txt"
+$Work  = Join-Path $env:TEMP "GTA6_Khmer_work"
+Add-Type -AssemblyName System.Windows.Forms
+
+function Say($m, $color = "Gray") { Write-Host $m -ForegroundColor $color; Add-Content $Log ("{0}  {1}" -f (Get-Date -Format "HH:mm:ss"), $m) -Encoding utf8 }
+function Popup($km, $en, $icon = "Information") {
+    if ($NoPopup) { return }
+    [void][System.Windows.Forms.MessageBox]::Show("$km`n`n$en", "GTA VI Khmer", "OK", $icon)
+}
+function Fail($km, $en) { Say "ERROR: $en" Red; Popup $km $en "Error"; exit 1 }
+function Pick($desc) {
+    $d = New-Object System.Windows.Forms.FolderBrowserDialog; $d.Description = $desc
+    if ($d.ShowDialog() -eq "OK") { return $d.SelectedPath } else { return $null }
+}
+function Vice([string[]]$a) {
+    # vicerpf prints progress "note:" lines on stderr: that's not an error, only its exit code counts
+    $old = $ErrorActionPreference; $ErrorActionPreference = "Continue"
+    $out = & $V @a 2>&1 | ForEach-Object { "$_" } | Out-String
+    $code = $LASTEXITCODE; $ErrorActionPreference = $old
+    Add-Content $Log $out -Encoding utf8
+    if ($code -ne 0) { throw "vicerpf failed ($code): $($a[0..3] -join ' ')" }
+    return $out
+}
+trap {
+    Say "ERROR: $_" Red
+    Popup "មានបញ្ហាកើតឡើង។ សូមមើល install_log.txt (ហ្គេមរបស់អ្នកមិនត្រូវបានប៉ះពាល់ទេ)។" "Something went wrong. See install_log.txt (your game folder was not changed)." "Error"
+    exit 1
+}
+
+Set-Content $Log "" -Encoding utf8
+Write-Host ""
+Write-Host "  ==========================================" -ForegroundColor Cyan
+Write-Host "    GTA VI Khmer fan translation  V2  ($Mode)" -ForegroundColor Cyan
+Write-Host "  ==========================================" -ForegroundColor Cyan
+Write-Host ""
+
+# ---------- 1. find the game and Vodka's mods folder ----------
+$game = $null; $mods = $null
+if (Test-Path $Saved) { $p = Get-Content $Saved; if ($p.Count -ge 2) { $game = $p[0]; $mods = $p[1] } }
+$drives = (Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Root -match '^[A-Z]:\\$' }).Root
+if (-not $game -or -not (Test-Path (Join-Path $game "game_scarlett_master.exe"))) {
+    $game = $null
+    foreach ($d in $drives) { foreach ($c in "Games\Grand Theft Auto VI\game", "Grand Theft Auto VI\game", "Games\GTA VI\game", "GTA VI\game", "Games\GTA6\game", "GTA6\game") {
+        if (-not $game -and (Test-Path (Join-Path $d "$c\game_scarlett_master.exe"))) { $game = Join-Path $d $c } } }
+    if (-not $game) {
+        Say "Game folder not found by itself: asking." Yellow
+        $game = Pick "Pick the GTA VI 'game' folder (the one that has game_scarlett_master.exe) / ជ្រើសថត game របស់ GTA VI"
+        if (-not $game -or -not (Test-Path (Join-Path $game "game_scarlett_master.exe"))) {
+            Fail "រកមិនឃើញថតហ្គេម (game_scarlett_master.exe) ទេ។" "Could not find the game folder (it must contain game_scarlett_master.exe)." }
+    }
+}
+if (-not $mods -or -not (Test-Path $mods)) {
+    $mods = $null
+    foreach ($d in $drives) { foreach ($c in "Games\Vodka Launcher\mods", "Vodka Launcher\mods", "Games\Vodka\mods", "Vodka\mods") {
+        if (-not $mods -and (Test-Path (Join-Path $d $c))) { $mods = Join-Path $d $c } } }
+    if (-not $mods) {
+        Say "Vodka Launcher mods folder not found by itself: asking." Yellow
+        $mods = Pick "Pick Vodka Launcher's 'mods' folder / ជ្រើសថត mods របស់ Vodka Launcher"
+        if (-not $mods) { Fail "រកមិនឃើញថត mods របស់ Vodka Launcher ទេ។" "Could not find Vodka Launcher's mods folder." }
+    }
+}
+Set-Content $Saved @($game, $mods) -Encoding utf8
+Say "Game folder : $game"
+Say "Mods folder : $mods"
+
+# ---------- 2. the game must be closed ----------
+if ($Mode -ne "buildonly" -and (Get-Process | Where-Object { $_.ProcessName -match '^(vodka|game_scarlett_master)$' })) {
+    Fail "សូមបិទហ្គេម និង Vodka Launcher សិន រួចចុចម្ដងទៀត។" "Please close the game AND Vodka Launcher first, then run this again."
+}
+
+# ---------- uninstall ----------
+if ($Mode -eq "uninstall") {
+    Say "Removing the Khmer translation ..." Cyan
+    $list = Vice @("--layer", "vodka", "mod", "list", "--mods", $mods)
+    if ($list -notmatch "KhmerNative") { Popup "មិនមានការបកប្រែខ្មែរដំឡើងទេ។" "The Khmer translation is not installed."; exit 0 }
+    Vice @("--layer", "vodka", "mod", "uninstall", $game, "KhmerNative", "--mods", $mods) | Out-Null
+    Say "Removed. The game is back to normal." Green
+    Popup "បានលុបរួចរាល់ ✅ ហ្គេមត្រឡប់ទៅដូចដើមវិញ។" "Removed ✅ The game is back to normal."
+    exit 0
+}
+
+# ---------- 3. space ----------
+$free = [math]::Round((Get-PSDrive ($mods.Substring(0, 1))).Free / 1GB, 1)
+$have = 0; $r = Join-Path $mods "rpf"
+if (Test-Path $r) { $have = [math]::Round(((Get-ChildItem $r -Recurse -File | Measure-Object Length -Sum).Sum) / 1GB, 1) }
+$need = [math]::Max(5, 25 - $have)
+Say "Free space on drive $($mods.Substring(0,1)): $free GB (needs about $need GB)"
+if ($Mode -ne "buildonly" -and $free -lt $need) {
+    Fail "ទំហំថាសមិនគ្រប់ទេ៖ ត្រូវការប្រហែល $need GB ទំនេរ (មានតែ $free GB)។" "Not enough disk space: about $need GB free is needed on drive $($mods.Substring(0,1)): (you have $free GB)."
+}
+
+# ---------- 4. read the player's own game text ----------
+$t0 = Get-Date
+if (Test-Path $Work) { Remove-Item $Work -Recurse -Force }
+New-Item -ItemType Directory -Force (Join-Path $Work "bases") | Out-Null
+Add-Type -Path (Join-Path $Files "KhmerBuilder.cs")
+$parts = @(
+    @("lang_en",  "data.rpf/8410e9bb60b98d7e.rpf"), @("lang_pl",  "data.rpf/7d7a577c510459de.rpf"),
+    @("story_en", "pack/story000/story000.rpf/4c1f373f979f756c.rpf"), @("story_pl", "pack/story000/story000.rpf/eaa7edd666888de9.rpf"),
+    @("mg_en",    "pack/shared_minigame000/shared_minigame000.rpf/01ef8ac24f7008a2.rpf"), @("mg_pl", "pack/shared_minigame000/shared_minigame000.rpf/1b37c4ec3274686f.rpf"))
+$i = 0
+foreach ($p in $parts) {
+    $i++; Say "Reading your game's text ($i of 6) ..." Cyan
+    try { Vice @("convert", "$game\$($p[1])", "-o", (Join-Path $Work $p[0])) | Out-Null }
+    catch { Fail "អានអត្ថបទហ្គេមមិនបានទេ។ ការបកប្រែនេះសម្រាប់តែហ្គេមកំណែ 1.0.2.1 ប៉ុណ្ណោះ។" "Could not read the game text. This translation is only for game build 1.0.2.1 (see install_log.txt)." }
+}
+Say "Reading the fonts and start-up tables ..." Cyan
+foreach ($line in Get-Content (Join-Path $Files "mod_plan.txt") -Encoding utf8) {
+    $f = $line -split "`t"
+    if ($f[0] -eq "patch") {
+        $dst = Join-Path $Work ("bases\" + ($f[2] -split "/")[-1])
+        cmd /c "`"$V`" cat `"$game\$($f[1])`" > `"$dst`"" | Out-Null
+        if ($LASTEXITCODE -ne 0) { Fail "អានឯកសារហ្គេមមិនបានទេ។" "Could not read a game file: $($f[1])" }
+    }
+}
+
+# ---------- 5. build the mod ----------
+Say "Putting the Khmer in (about 1-3 minutes) ..." Cyan
+$mod = if ($OutDir) { $OutDir } else { Join-Path $Work "KhmerNative" }
+if (Test-Path $mod) { Remove-Item $mod -Recurse -Force }
+try { $rep = [KhmerBuilder]::Build($Files, $Work, $mod); Say $rep }
+catch {
+    $msg = $_.Exception.InnerException.Message; if (-not $msg) { $msg = $_.Exception.Message }
+    Add-Content $Log $msg -Encoding utf8
+    if ($msg -match "GAME_VERSION") { Fail "ហ្គេមរបស់អ្នកមិនមែនកំណែ 1.0.2.1 ដែលការបកប្រែនេះធ្វើសម្រាប់ទេ។ មិនបានប្តូរអ្វីទេ។" "Your game is not build 1.0.2.1, which this translation was made for. Nothing was changed." }
+    Fail "បង្កើត mod មិនបានទេ។ សូមមើល install_log.txt" "Building the mod failed. See install_log.txt"
+}
+if ($Mode -eq "buildonly") { Say "Build only: mod written to $mod" Green; exit 0 }
+Vice @("mod", "check", $game, $mod) | Out-Null
+
+# ---------- 6. install ----------
+$loader = Join-Path $mods "vicerpf_mods.dll"
+if (-not (Test-Path $loader)) { Copy-Item (Join-Path $Files "vicerpf\vicerpf_mods.dll") $loader; Say "Added the mod loader (vicerpf_mods.dll) to the mods folder." }
+Say "Installing into the game (about 1-2 minutes, the big story archive takes the longest) ..." Cyan
+Vice @("--layer", "vodka", "mod", "install", $game, $mod, "--mods", $mods) | Out-Null
+Remove-Item $Work -Recurse -Force -ErrorAction SilentlyContinue
+$min = [math]::Round(((Get-Date) - $t0).TotalMinutes, 1)
+Say "DONE in $min minutes. Start the game with Vodka Launcher and pick ENGLISH in the language settings." Green
+Popup "ដំឡើងរួចរាល់ ✅`nបើកហ្គេមតាម Vodka Launcher ហើយជ្រើសភាសា English ក្នុងការកំណត់ ដើម្បីមើលជាភាសាខ្មែរ។`n(ភាសា Polski = អក្សរអង់គ្លេស)" "Installed ✅`nStart the game with Vodka Launcher and choose ENGLISH in the language settings to get Khmer.`n(Polski = English text)"
