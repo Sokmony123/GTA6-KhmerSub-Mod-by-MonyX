@@ -1,4 +1,4 @@
-﻿#  GTA VI Khmer fan translation V3 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.0 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  Vodka Launcher "mods" folder (the same way any vicerpf mod is installed).
 param([ValidateSet("install", "uninstall", "buildonly")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup, [string]$GamePath = "", [string]$ModsPath = "")
@@ -13,7 +13,7 @@ Add-Type -AssemblyName System.Windows.Forms
 function Say($m, $color = "Gray") { Write-Host $m -ForegroundColor $color; Add-Content $Log ("{0}  {1}" -f (Get-Date -Format "HH:mm:ss"), $m) -Encoding utf8 }
 function Popup($km, $en, $icon = "Information") {
     if ($NoPopup) { return }
-    [void][System.Windows.Forms.MessageBox]::Show("$km`n`n$en", "GTA VI Khmer", "OK", $icon)
+    [void][System.Windows.Forms.MessageBox]::Show("$km`n`n$en", "GTAVI KhmerSub by MonyX (Fan-Made)", "OK", $icon)
 }
 function Fail($km, $en) { Say "ERROR: $en" Red; Popup $km $en "Error"; exit 1 }
 function Pick($desc) {
@@ -38,7 +38,7 @@ trap {
 Set-Content $Log "" -Encoding utf8
 Write-Host ""
 Write-Host "  ==========================================" -ForegroundColor Cyan
-Write-Host "    GTA VI Khmer fan translation  V3  ($Mode)" -ForegroundColor Cyan
+Write-Host "    GTAVI KhmerSub by MonyX (Fan-Made)  V4.0  ($Mode)" -ForegroundColor Cyan
 Write-Host "  ==========================================" -ForegroundColor Cyan
 Write-Host ""
 
