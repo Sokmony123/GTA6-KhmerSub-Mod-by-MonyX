@@ -124,10 +124,12 @@ public static class KhmerBuilder
             if (line.StartsWith("#T\t")) { string[] h = line.Split('\t'); cur = new Dictionary<string, string>(); kh[h[1] + "|" + h[2]] = cur; continue; }
             int tab = line.IndexOf('\t'); cur[line.Substring(0, tab)] = Unesc(line.Substring(tab + 1)); nk++;
         }
-        Dictionary<string, Dictionary<string, string>[]> idx = new Dictionary<string, Dictionary<string, string>[]>();
-        foreach (string part in new string[] { "lang", "story", "mg" })
-            idx[part] = new Dictionary<string, string>[] { Index(Path.Combine(work, part + "_en")), Index(Path.Combine(work, part + "_pl")) };
-        int en = 0, pl = 0, pt = 0, placed = 0, missingLabels = 0;
+        // V3: Khmer goes into the ITALIAN slot. work\<part>_en = English text, work\<part>_it = Italian labels,
+        // work\lang_pl = Polish menus (only for the language list rename)
+        Dictionary<string, Dictionary<string, string>> idx = new Dictionary<string, Dictionary<string, string>>();
+        foreach (string d in new string[] { "lang_en", "lang_it", "lang_pl", "story_en", "story_it", "mg_en", "mg_it" })
+            idx[d] = Index(Path.Combine(work, d));
+        int kt = 0, rn = 0, pt = 0, placed = 0, missingLabels = 0;
         foreach (string line in File.ReadAllLines(Path.Combine(files, "mod_plan.txt"), Utf8))
         {
             if (line.Length == 0) continue;
@@ -136,38 +138,36 @@ public static class KhmerBuilder
             {
                 ApplyPatch(Path.Combine(work, "bases", name), Path.Combine(files, "patches", name + ".kpatch"), dest); pt++; continue;
             }
-            Dictionary<string, string>[] ix = idx[f[1]];
-            if (!ix[0].ContainsKey(name) && f[0] == "en") throw new Exception("GAME_VERSION: table " + name + " not found in your game");
-            Table E = ix[0].ContainsKey(name) ? ReadTable(ix[0][name]) : new Table();
+            if (f[0] == "rn")   // the player's own English / Polish table with one label renamed ("Italian" -> "Khmer")
+            {
+                Dictionary<string, string> ix = idx[f[1]];
+                if (!ix.ContainsKey(name)) throw new Exception("GAME_VERSION: table " + name + " not found in your game");
+                Table T = File.Exists(dest) ? ReadTable(dest) : ReadTable(ix[name]);
+                if (!T.Map.ContainsKey(f[3])) throw new Exception("GAME_VERSION: language name label missing in " + name);
+                T.Map[f[3]] = f[4]; WriteTable(dest, T); rn++; continue;
+            }
+            // "it": Italian labels; Khmer line if we have one, else the English text, else (no English twin) the Italian text
+            Dictionary<string, string> ie = idx[f[1] + "_en"], ii = idx[f[1] + "_it"];
+            if (!ii.ContainsKey(name)) throw new Exception("GAME_VERSION: table " + name + " not found in your game");
+            Table E = ie.ContainsKey(name) ? ReadTable(ie[name]) : new Table();
+            Table I = ReadTable(ii[name]);
             Table outT = new Table();
-            if (f[0] == "en")
+            Dictionary<string, string> k;
+            kh.TryGetValue(f[1] + "|" + name, out k);
+            if (k != null) foreach (string l in k.Keys) if (!I.Map.ContainsKey(l) || !E.Map.ContainsKey(l)) missingLabels++;
+            foreach (string l in I.Keys)
             {
-                Dictionary<string, string> k;
-                kh.TryGetValue(f[1] + "|" + name, out k);
-                if (k != null) foreach (string l in k.Keys) if (!E.Map.ContainsKey(l)) missingLabels++;
-                foreach (string l in E.Keys)
-                {
-                    string v; if (k != null && k.TryGetValue(l, out v)) { outT.Keys.Add(l); outT.Map[l] = v; placed++; }
-                    else { outT.Keys.Add(l); outT.Map[l] = E.Map[l]; }
-                }
-                en++;
+                string v, e;
+                outT.Keys.Add(l);
+                if (!E.Map.TryGetValue(l, out e)) outT.Map[l] = I.Map[l];
+                else if (k != null && k.TryGetValue(l, out v)) { outT.Map[l] = v; placed++; }
+                else outT.Map[l] = e;
             }
-            else
-            {
-                if (!ix[1].ContainsKey(name)) throw new Exception("GAME_VERSION: Polish table " + name + " not found in your game");
-                Table P = ReadTable(ix[1][name]);
-                foreach (string l in P.Keys)
-                {
-                    string t = P.Map[l], v;
-                    if (E.Map.TryGetValue(l, out v)) t = v; else if (PolishLetters.IsMatch(t)) t = "";
-                    outT.Keys.Add(l); outT.Map[l] = t;
-                }
-                pl++;
-            }
+            kt++;
             WriteTable(dest, outT);
         }
         if (missingLabels > 50) throw new Exception("GAME_VERSION: " + missingLabels + " Khmer lines have no place in your game's text");
         File.Copy(Path.Combine(files, "vicerpf-mod.json"), Path.Combine(mod, "vicerpf-mod.json"), true);
-        return "Khmer lines placed: " + placed + " of " + nk + " | English-setting tables " + en + " | Polish-setting tables " + pl + " | patched files " + pt + " | lines without a place " + missingLabels;
+        return "Khmer lines placed: " + placed + " of " + nk + " | Khmer tables " + kt + " | language-list renames " + rn + " | patched files " + pt + " | lines without a place " + missingLabels;
     }
 }
