@@ -1,4 +1,4 @@
-# 🇰🇭 GTA VI Khmer Translation, V2 (fan-made)
+# 🇰🇭 GTA VI Khmer Translation, V3 (fan-made)
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
@@ -12,36 +12,40 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
 
 ## ⚠️ READ THIS FIRST (important)
 
-1. **This REPLACES the ENGLISH language setting.**
-   - **English** setting → the game shows **Khmer** 🇰🇭
-   - **Polski** (Polish) setting → the game shows the normal **English** text
-   - Voices stay **English** in both.
-   - The real Polish text is not shown while this is installed. Uninstall to get everything back to normal.
+1. **Khmer is a new choice in the language list.**
+   - In the game's language settings, choose **Khmer** (it shows **ភាសាខ្មែរ** once Khmer is on).
+   - **English stays the default** and **all other languages stay normal**.
+   - Khmer takes the place of the **Italian** language slot, so **Italian text is not available** while this is installed. Uninstall to get Italian back.
+   - Voices stay **English**.
+   - In Khmer mode, the **Settings menu stays in English** on purpose (easier for most players). The phone settings are Khmer.
 2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with **Vodka Launcher**. Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
 3. **Disk space: keep about 25 GB free** on the drive where Vodka Launcher's `mods` folder is. The game's mod system rebuilds a few big archive files (about **20 GB**) inside that `mods` folder. Your game folder itself is **never** changed.
 4. **Close the game and Vodka Launcher** before installing or uninstalling.
-5. If you used our old **KhmerSubs** box mod (V1), **remove it** first. It draws over this translation and turns the Khmer into strange Latin letters.
+5. **Don't unzip into Vodka Launcher's `mods` folder.** Unzip anywhere else (for example your Desktop). The installer puts the mod in the right place.
+6. If you used our old **KhmerSubs** box mod (V1), **remove it** first. It draws over this translation and turns the Khmer into strange Latin letters.
+7. **Nothing else to download:** no Python, no extra programs. It uses only what Windows 10/11 already has, plus the bundled vicerpf.
 
 ---
 
-## ✅ Install: one click
+## ✅ Install
 
 1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
 2. Close the game and Vodka Launcher.
 3. Double-click **`Install Khmer.bat`**.
-   - It finds your game and Vodka folders by itself. If it can't, it asks you to pick them.
-   - It checks the game version and your free space.
-   - It reads **your own game's** text, puts the Khmer in, and installs it.
-   - On most PCs it takes **2-5 minutes**. At the end, a message says **Installed ✅**.
-4. Start the game with Vodka Launcher → **Settings → Language → English** → Khmer! 🎉
+4. **You choose the folders yourself** (nothing is searched automatically):
+   - **Step 1 of 2:** choose your GTA VI **`game`** folder (the one that has `game_scarlett_master.exe`).
+   - **Step 2 of 2:** choose the **`mods`** folder inside your Vodka Launcher folder.
+   - Picked the wrong folder? It tells you (in Khmer and English) and lets you choose again. **Cancel** = nothing changes.
+5. It checks the game version and your free space, reads **your own game's** text, puts the Khmer in, and installs it. On most PCs it takes **2-5 minutes**. At the end, a message says **Installed ✅**.
+6. Start the game with Vodka Launcher → **Settings → Language → Khmer** 🎉
 
 **Windows warning?** If Windows shows "Windows protected your PC", click **More info → Run anyway**. This happens with any downloaded `.bat` file.
 
 ## ❌ Uninstall
 
-Close the game and Vodka Launcher, then double-click **`Uninstall Khmer.bat`**. The game goes back to normal.
+Close the game and Vodka Launcher, then double-click **`Uninstall Khmer.bat`** and choose the same 2 folders. The game goes back to normal (Italian included).
 
-## 🔄 Update to a newer version
+## 🔄 Update from an older version
 
 Download the new ZIP and run its `Install Khmer.bat`. It replaces the old version by itself.
 
@@ -53,10 +57,10 @@ We have nothing to hide. **Scan it as much as you want:**
 
 - Upload the ZIP or any file to **[VirusTotal](https://www.virustotal.com)**, or scan it with Windows Defender.
 - **Every script is plain text**, so you can open and read it in Notepad:
-  - `Install Khmer.bat` / `Uninstall Khmer.bat`: 4 lines each, they only start `files\installer.ps1`
+  - `Install Khmer.bat` / `Uninstall Khmer.bat`: 5 lines each, they only start `files\installer.ps1`
   - `files\installer.ps1`: the installer (PowerShell, built into Windows)
   - `files\KhmerBuilder.cs`: the code that puts the Khmer into the game text
-- The installer **never** touches your game folder, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only writes into Vodka Launcher's `mods` folder, the same way any mod does.
+- The installer **never** touches your game folder, never searches your PC, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only writes into the Vodka Launcher `mods` folder **you choose**, the same way any mod does.
 - `files\vicerpf\vicerpf.exe` is the official, open-source **vicerpf 0.7.0** (MIT license), unchanged. Compare its SHA-256 with the official release list (`SHA256SUMS`) at <https://github.com/0x000NULL/vicerpf/releases>:
 
   ```
@@ -87,7 +91,7 @@ Found a bad line? Open an **Issue** with a **screenshot** and what it should say
 
 ## 📊 What's translated
 
-- **About 98.8%** of the game text: menus, phone, messages, emails, items, mission objectives and story subtitles.
+- **About 98.6%** of the game text: menus, phone, messages, emails, items, mission objectives and story subtitles.
 - Khmer letters are drawn with the **Kantumruy Pro** font, added into the game's own fonts.
 
 ---
@@ -131,5 +135,5 @@ A log of each install is written to `install_log.txt` next to the .bat files. Se
 ## 🗂️ About this repository
 
 - **Download the mod from [Releases](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases)** (the ZIP). The repository itself holds the readable scripts (`installer/`) so anyone can check them before downloading. The big data files (Khmer lines, patches, vicerpf.exe) are only in the release ZIP.
-- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V2.
+- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V3.
 - Scripts in this repository: MIT license (see `LICENSE`). vicerpf: MIT, by Ethan Aldrich. Kantumruy Pro: SIL OFL 1.1.

@@ -1,6 +1,18 @@
 # Changelog
 
-## v2.0 — 2026-12-22 (KhmerNative: native Khmer, replaces the V1 box mod)
+## v3.0 — 2026-12-22 (first public download of the native Khmer translation)
+
+- **Khmer is its own choice in the language list** ("Khmer", shown as ភាសាខ្មែរ in Khmer mode). It takes the Italian slot.
+- **English stays the default, and Polish and the other languages are back to normal.** V2's "English = Khmer, Polski = English" setup is gone. Only Italian is unavailable while Khmer is installed.
+- **Fixed broken letters in titles, tabs and button labels.** The game writes those in CAPITALS, which turned some Khmer syllables into others (ការ → កាយ, ប → ម) or dropped vowels. Every Khmer syllable now uses a code with no capital form.
+- The Settings menu stays **English** in Khmer mode. "Settings" is **ការកំណត់** in the pause menu and the phone.
+- The phone's Space button says **ចុចចូល**.
+- Word fixes, for example ប្រព័ន្ធ and អ្នកតំបន់.
+- **The installer no longer searches your PC.** You choose the GTA VI `game` folder and the Vodka Launcher `mods` folder yourself, with clear Khmer and English steps. Uninstall works the same way.
+- Still nothing extra to install: no Python. About 98.6% of the game text is Khmer. Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+- Known issues are unchanged: បង/អូន by gender, manners toward elders, lovers sometimes saying អញ/ហ្អែង/ឯង, some adult-language lines.
+
+## v2.0 — 2026-12-22 (never released as a download, replaced by v3.0)
 
 - **New approach:** Khmer is now built into the game's own text and fonts. No overlay box, no ViceHook needed.
 - **English setting = Khmer**, **Polski setting = English text**. Voices stay English.
