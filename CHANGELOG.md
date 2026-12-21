@@ -1,5 +1,21 @@
 # Changelog
 
+## v4.0 — 2026-12-22: GTAVI KhmerSub by MonyX (Fan-Made), big improvement
+
+- **New name:** GTAVI KhmerSub by MonyX (Fan-Made).
+- **Lovers:** a man says បង and calls his partner អូន (she does the reverse), and couples no longer say អញ/ហ្អែង to each other outside real fights. About 1,600 adult and intimate lines were fixed.
+- **Character pronoun table:** about 630 lines. Jason and Lucia say បង/អូន; Brian is ពូ, Lori is មីង; older or important people are លោក/អ្នកស្រី.
+- **Strangers and elders:** about 500 lines changed to polite ខ្ញុំ/អ្នក/លោក/អ្នកស្រី. People switch to អញ/ហ្អែង only when angry or fighting. Friends keep អញ/ឯង.
+- **Mixed lines fixed:** about 440 lines that mixed polite and rough pronouns now use one style.
+- **Swear words and rough words, all changed:**
+  - The filler swear ម៉ែវា is removed from all 30,492 lines that had it.
+  - New exclamations: ចុយម្រាយ! (Fuck!/Damn!), ងាប់ហើយ! (Oh shit!), ចុយយក្ស! (Holy shit!), បោះចោលទៅ! (Fuck this!), ឡូយមែន! (Hell yeah!), អត់ដាច់ខាត! (Hell no!), យី! (dang).
+  - Questions: ស្អី / អ្នកណាគេ in place of "what the fuck / who the hell".
+  - "Fuck you" → អាចុយម្រាយ!/មីចុយម្រាយ! by target, or ទៅងាប់ទៅ! (about 2,800 lines). ម៉ែហ្អែង appears only for real "your mom" lines.
+  - Insults by target gender: អាថោកទាប/មីថោកទាប (asshole), អាសំរាម (bastard), អាញី (bitch said to a man).
+- Still about 98.6% of the game text in Khmer. Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+- Known issue: the game text doesn't say who is talking to whom, so a few pronouns or genders can still be wrong. Please report them with a screenshot.
+
 ## v3.0 — 2026-12-22 (first public download of the native Khmer translation)
 
 - **Khmer is its own choice in the language list** ("Khmer", shown as ភាសាខ្មែរ in Khmer mode). It takes the Italian slot.

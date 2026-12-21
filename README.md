@@ -1,6 +1,8 @@
-# 🇰🇭 GTA VI Khmer Translation, V3 (fan-made)
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.0
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
+
+> **V4.0 is a big improvement:** the way people talk is fixed all over the game. Lovers, friends, strangers, elders and enemies now speak the way Khmer people really do, and the swear words and rough words were changed to sound natural. See **What's new in V4.0** below.
 
 An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players can understand and enjoy the game. The game doesn't come with Khmer, so we made it ourselves. ❤️
 
@@ -74,14 +76,28 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ---
 
+## ✨ What's new in V4.0
+
+- **Lovers talk like lovers:** a man says **បង** and calls his partner **អូន**, and she does the reverse. Couples no longer say អញ / ហ្អែង to each other, except in a real fight.
+- **Jason and Lucia** say **បង / អូន** to each other. Other main characters follow a pronoun table: for example, Brian is **ពូ**, and older or important people are **លោក / អ្នកស្រី**.
+- **Strangers and elders:** normal strangers speak politely (**ខ្ញុំ / អ្នក**), and elders get **លោក / អ្នកស្រី / ពូ / មីង**. When someone gets angry or starts a fight, they switch to **អញ / ហ្អែង**.
+- **Friends and crew** keep the casual **អញ / ឯង**.
+- **One style per line:** fixed lines that mixed polite and rough words in the same sentence (like ខ្ញុំសុំទោស… អញមិនដឹង…).
+- **Swear words and rough words, all changed to sound natural:**
+  - The old filler swear **ម៉ែវា** is gone from the whole game (about 30,000 lines).
+  - "Fuck! / Damn!" → **ចុយម្រាយ!**, "Oh shit!" → **ងាប់ហើយ!**, "Holy shit!" → **ចុយយក្ស!**, "Fuck this!" → **បោះចោលទៅ!**, "Hell yeah!" → **ឡូយមែន!**
+  - "What the fuck…?" → **ស្អី**, "Who the hell…?" → **អ្នកណាគេ**.
+  - "Fuck you!" → **អាចុយម្រាយ! / មីចុយម្រាយ!**, depending on whether a man or a woman is being insulted.
+  - Insults match the target: **អាថោកទាប / មីថោកទាប**, **អាសំរាម**, **អាញី**.
+  - **ម៉ែហ្អែង** now appears only when the English really says "your mom".
+- **Adult scenes** read smoother and more natural.
+
 ## 🚧 Known issues (we're fixing them)
 
-The translation is **understandable**, but not perfect yet. More updates are coming:
+The translation is **understandable** and much better in V4.0, but not perfect yet:
 
-- **បង / អូន** are sometimes mixed up between male and female speakers.
-- Polite manners toward **older men and women** are not always right.
-- **Lovers** sometimes say **អញ / ហ្អែង / ឯង** to each other by accident (too rough for a couple).
-- Some subtitles with **adult language** aren't smooth yet.
+- The game text doesn't say **who is talking to whom**, so in some lines the pronoun or the gender (អា / មី, បង / អូន) can still be wrong.
+- Lines that never say a name may not follow the pronoun table yet.
 - Road signs, station boards and a few lines with no translation yet stay **English**.
 - The translation was made with help from **AI tools** (Gemini free tier) and checked by MonyX. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
 
@@ -135,5 +151,5 @@ A log of each install is written to `install_log.txt` next to the .bat files. Se
 ## 🗂️ About this repository
 
 - **Download the mod from [Releases](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases)** (the ZIP). The repository itself holds the readable scripts (`installer/`) so anyone can check them before downloading. The big data files (Khmer lines, patches, vicerpf.exe) are only in the release ZIP.
-- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V3.
+- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V4.0.
 - Scripts in this repository: MIT license (see `LICENSE`). vicerpf: MIT, by Ethan Aldrich. Kantumruy Pro: SIL OFL 1.1.
