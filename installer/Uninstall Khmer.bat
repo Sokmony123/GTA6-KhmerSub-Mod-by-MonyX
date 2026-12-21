@@ -1,5 +1,5 @@
 @echo off
-title GTA VI Khmer - Uninstall
+title GTAVI KhmerSub by MonyX (Fan-Made) V4.0 - Uninstall
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0files\installer.ps1" -Mode uninstall
 echo.
 pause

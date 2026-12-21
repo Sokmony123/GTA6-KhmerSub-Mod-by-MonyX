@@ -1,5 +1,5 @@
 @echo off
-title GTA VI Khmer - Install
+title GTAVI KhmerSub by MonyX (Fan-Made) V4.0 - Install
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0files\installer.ps1" -Mode install
 echo.
 pause
