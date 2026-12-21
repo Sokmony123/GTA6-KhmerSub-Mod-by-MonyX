@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0 — 2026-12-22 (KhmerNative: native Khmer, replaces the V1 box mod)
+
+- **New approach:** Khmer is now built into the game's own text and fonts. No overlay box, no ViceHook needed.
+- **English setting = Khmer**, **Polski setting = English text**. Voices stay English.
+- About **98.8%** of the game text in Khmer: menus, phone, messages, emails, items, mission objectives and story subtitles.
+- **One-click install** (`Install Khmer.bat`) and uninstall (`Uninstall Khmer.bat`). Nothing extra to install: it uses Windows PowerShell and the bundled vicerpf 0.7.0 (MIT).
+- The installer reads the player's **own** game files. The download contains **no game files and no game text**, only our Khmer translation and patches.
+- Needs about **25 GB free** (the mod system rebuilds about 20 GB of archives in Vodka Launcher's `mods` folder). The game folder is never changed.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+- Known issues: បង/អូន by gender, manners toward elders, lovers sometimes saying អញ/ហ្អែង/ឯង, some adult-language lines not smooth yet. Fixes are coming.
+- Translation made with help from AI tools (Gemini free tier) and checked by MonyX. Inspired by Noobie GMK.
+- V1 (KhmerSubs box overlay) is no longer updated; its files stay in the repository for history.
 ## v1.1.0-beta.1 — 2026-12-20
 
 - Published an updated free install package and source release. The Lua overlay logic is unchanged from v1.0-beta; the manifest version and project progress notes are updated.

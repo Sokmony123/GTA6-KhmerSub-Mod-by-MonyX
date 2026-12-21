@@ -1,75 +1,135 @@
-# Gta 6 KhmerSub - Mod by MonyX
+# 🇰🇭 GTA VI Khmer Translation, V2 (fan-made)
 
-**Version 1.1 Beta** · English subtitle overlay in Khmer for GTA VI
+**ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-This is a free, open-source fan-made mod by MonyX. It draws Khmer translations over the game's English subtitle text because the tested game font does not render Khmer glyphs correctly.
+An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players can understand and enjoy the game. The game doesn't come with Khmer, so we made it ourselves. ❤️
 
-## Why I made it
+**Why I made it:** I made this for my brother, who has trouble understanding English, so he could follow the missions and enjoy the game. Then I wanted every Khmer player to have it too. Inspired by **Noobie GMK**, whose GTA VI work motivated me. Thank you! 🙏
 
-This project is inspired by [Noobie GMK](https://www.noobiegmksite.com), whose GTA VI work motivated me. I made this early version for my brother, who has trouble understanding English mission text. I did not want him to have to wait for a future PC release to follow the missions, so I started building a Khmer subtitle overlay for him. Thank you, Noobie GMK, for the inspiration.
+> **Not made by or connected to Rockstar Games or Take-Two Interactive.** GTA VI and all its content belong to them. This package contains **no game files and no game text**. It only contains our Khmer translation and the installer. You need your **own copy** of the game.
 
-## Compatibility
+---
 
-- **Tested:** GTA VI Xbox build running on PC, build 1.0.2.1, with **VODKA Launcher** and ViceHook 0.21.0.
-- **Other launchers and game builds:** not tested; compatibility is unknown.
-- This is an unofficial community project and is not affiliated with Rockstar Games, VODKA Launcher, or ViceHook.
+## ⚠️ READ THIS FIRST (important)
 
-## What is included
+1. **This REPLACES the ENGLISH language setting.**
+   - **English** setting → the game shows **Khmer** 🇰🇭
+   - **Polski** (Polish) setting → the game shows the normal **English** text
+   - Voices stay **English** in both.
+   - The real Polish text is not shown while this is installed. Uninstall to get everything back to normal.
+2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with **Vodka Launcher**. Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
+3. **Disk space: keep about 25 GB free** on the drive where Vodka Launcher's `mods` folder is. The game's mod system rebuilds a few big archive files (about **20 GB**) inside that `mods` folder. Your game folder itself is **never** changed.
+4. **Close the game and Vodka Launcher** before installing or uninstalling.
+5. If you used our old **KhmerSubs** box mod (V1), **remove it** first. It draws over this translation and turns the Khmer into strange Latin letters.
 
-- `mod/KhmerSubs/main.lua` — subtitle and objective overlay, missing-line catcher, and display settings.
-- `mod/KhmerSubs/manifest.ini` and `settings.txt` — ViceHook mod metadata and default settings.
-- `mod/KhmerSubs/KantumruyPro.ttf` — Khmer-capable font, distributed with its OFL notice.
-- `tools/build-local-data.ps1` — makes small TSV files from a local translation-memory CSV.
+---
 
-**The repository does not include game archives, extracted game text, translation tables, or MonyX's translation memory.** The Lua mod needs local `khmer_1.tsv`, `khmer_2.tsv`, and later files containing `English<TAB>Khmer` pairs to display translated lines. The build tool creates those from a CSV you already have permission to use.
+## ✅ Install: one click
 
-The mod source is licensed under the MIT License in `LICENSE`, so others can use, modify, and share the source under that license. The font remains under its included SIL Open Font License notice. The install ZIP and source are free to download.
+1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
+2. Close the game and Vodka Launcher.
+3. Double-click **`Install Khmer.bat`**.
+   - It finds your game and Vodka folders by itself. If it can't, it asks you to pick them.
+   - It checks the game version and your free space.
+   - It reads **your own game's** text, puts the Khmer in, and installs it.
+   - On most PCs it takes **2-5 minutes**. At the end, a message says **Installed ✅**.
+4. Start the game with Vodka Launcher → **Settings → Language → English** → Khmer! 🎉
 
-## Translation status and limits
+**Windows warning?** If Windows shows "Windows protected your PC", click **More info → Run anyway**. This happens with any downloaded `.bat` file.
 
-- **Main worksheet:** 150,009 of 323,915 rows translated (**46.31%**), checked 2026-12-20.
-- **Minigame worksheet:** 95 of 1,769 rows translated (**5.37%**), checked 2026-12-20.
-- **Mission dialogue import:** completed through chunk 1201; chunk 1201 contains 300/300 imported lines. All 133 chunks in this import are complete. This does not mean the full game text corpus is finished.
-- **Local game data:** the current install reports 185,663 Khmer lines across eight TSV files. Translation tables remain private and are not included in this public release.
-- **Review status:** the latest import reports zero rows flagged for review.
-- **Translation model:** this beta was translated with Gemini's free-tier model. It is a community test version, not a professionally reviewed translation.
-- **Language quality:** much of the dialogue uses Khmer slang and casual speech. The meaning is generally understandable, but some slang, tone, pronouns, jokes, and phrasing may be awkward or inaccurate. Corrections and better Khmer translations are welcome.
-- **Future work:** a voice mod is a possible later project; it is not included in v1.1 Beta.
+## ❌ Uninstall
 
-## Choose how to use the project
+Close the game and Vodka Launcher, then double-click **`Uninstall Khmer.bat`**. The game goes back to normal.
 
-### Option 1: Install the mod files (translation TSVs required)
+## 🔄 Update to a newer version
 
-Download `KhmerSubs-v1.1.0-beta.1.zip` from the v1.1 Beta release assets. Extract it and copy the included `KhmerSubs` folder into `Vodka Launcher\mods\scripts\`. Install ViceHook separately using its own instructions; this project does not redistribute ViceHook files.
+Download the new ZIP and run its `Install Khmer.bat`. It replaces the old version by itself.
 
-The public ZIP contains the Lua mod, settings, and font, but no translation tables. You must add `khmer_*.tsv` files to `Vodka Launcher\mods\scripts\KhmerSubs\` before Khmer translations appear. Without those files, the mod has no English-to-Khmer line mappings to display. The font is already included; it is not a substitute for the TSV files.
+---
 
-### Option 2: Download and modify the source
+## 🛡️ No virus: check it yourself
 
-Download the repository source ZIP from the release or clone this repository. The editable project is under `mod/KhmerSubs/`; `tools/build-local-data.ps1` builds local TSV files from your private translation memory. The mod source is MIT licensed; the font has its own SIL Open Font License notice. Review the file licenses before redistributing a modified package.
+We have nothing to hide. **Scan it as much as you want:**
 
-After either option, start the game through VODKA Launcher and enable subtitles in the game settings.
+- Upload the ZIP or any file to **[VirusTotal](https://www.virustotal.com)**, or scan it with Windows Defender.
+- **Every script is plain text**, so you can open and read it in Notepad:
+  - `Install Khmer.bat` / `Uninstall Khmer.bat`: 4 lines each, they only start `files\installer.ps1`
+  - `files\installer.ps1`: the installer (PowerShell, built into Windows)
+  - `files\KhmerBuilder.cs`: the code that puts the Khmer into the game text
+- The installer **never** touches your game folder, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only writes into Vodka Launcher's `mods` folder, the same way any mod does.
+- `files\vicerpf\vicerpf.exe` is the official, open-source **vicerpf 0.7.0** (MIT license), unchanged. Compare its SHA-256 with the official release list (`SHA256SUMS`) at <https://github.com/0x000NULL/vicerpf/releases>:
 
-The mod displays a `KhmerSubs ready: N Khmer lines` message after loading. `PAGE UP` toggles the overlay. The `END` key toggles the missing-line catcher. See the source comments and the project handover for detailed development notes.
+  ```
+  59461FA98C17FC881ABF60A7483F1DE0BD2C40FA8BFEB1D6AADBCC93BD2A842A  vicerpf.exe
+  2726FCC232BED54659B34A2B39702D8CA5A6CBFEB3DDFAEE63C2ECF7B0229473  vicerpf_mods.dll
+  ```
 
-## Build local translation data
+  In PowerShell: `Get-FileHash files\vicerpf\vicerpf.exe`
 
-The CSV must have `english_text`, `khmer_translation`, and `status` columns. Only rows with `status` set to `done` and non-empty English and Khmer are included. Output is written to `local-build/`, not to the game or launcher folders.
+Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\build-local-data.ps1 -Memory .\my-private-translation-memory.csv
+---
+
+## 🚧 Known issues (we're fixing them)
+
+The translation is **understandable**, but not perfect yet. More updates are coming:
+
+- **បង / អូន** are sometimes mixed up between male and female speakers.
+- Polite manners toward **older men and women** are not always right.
+- **Lovers** sometimes say **អញ / ហ្អែង / ឯង** to each other by accident (too rough for a couple).
+- Some subtitles with **adult language** aren't smooth yet.
+- Road signs, station boards and a few lines with no translation yet stay **English**.
+- The translation was made with help from **AI tools** (Gemini free tier) and checked by MonyX. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
+
+Found a bad line? Open an **Issue** with a **screenshot** and what it should say. Thank you! 🙏
+
+---
+
+## 📊 What's translated
+
+- **About 98.8%** of the game text: menus, phone, messages, emails, items, mission objectives and story subtitles.
+- Khmer letters are drawn with the **Kantumruy Pro** font, added into the game's own fonts.
+
+---
+
+## 🙏 Credits
+
+| Who | What |
+|---|---|
+| **MonyX** | Khmer translation, testing and this mod |
+| **Noobie GMK** | The inspiration for this project |
+| **vicerpf** by **Ethan Aldrich** ([0x000NULL/vicerpf](https://github.com/0x000NULL/vicerpf)), MIT license | The tool that reads game archives and installs mods. Bundled unchanged in `files\vicerpf\`, with its `LICENSE` and `THIRD_PARTY_NOTICES.md` |
+| vicerpf's own credits: **forge9** (nineforge0), **bcpack-rs** (Ahmet Dedeler), **gta6x** (HolyRoses), all MIT | See `files\vicerpf\THIRD_PARTY_NOTICES.md` |
+| **Kantumruy Pro** font, © 2022 The Kantumruy Pro Project Authors ([googlefonts/kantumruy](https://github.com/googlefonts/kantumruy)), SIL Open Font License 1.1 | The Khmer letters. License in `files\licenses\KantumruyPro-OFL.txt` |
+| **Vodka Launcher** and its authors | Runs the game on PC. **Not included**: get it from its own official source |
+| **Rockstar Games / Take-Two Interactive** | GTA VI. All game content belongs to them. This is an unofficial fan project. |
+
+If we missed your credit, open an Issue and we'll add it right away.
+
+---
+
+## 📁 What's in the package
+
+```
+Install Khmer.bat        one-click install
+Uninstall Khmer.bat      one-click uninstall
+README.md                this file
+files\installer.ps1      the installer (plain text)
+files\KhmerBuilder.cs    puts the Khmer into your own game text (plain text)
+files\khmer_lines.txt    our Khmer translation (encoded for the game font)
+files\patches\           our font letters + start-up table changes (applied to YOUR own game files)
+files\mod_plan.txt       list of the mod's files
+files\vicerpf-mod.json   mod information for vicerpf
+files\vicerpf\           vicerpf 0.7.0 (MIT) + its licenses
+files\licenses\          Kantumruy Pro font license
 ```
 
-Review the generated TSV files before copying them into the mod folder. Do not commit private translation memory or generated game text to this repository.
+A log of each install is written to `install_log.txt` next to the .bat files. Send it with your Issue if something goes wrong.
 
-## Known limits
+---
 
-- The overlay covers English subtitles; it does not replace the game's native subtitle font.
-- HUD objective text is supported where a matching Khmer translation exists. Help prompts such as “Press E to…” are not exposed by the current ViceHook Lua API.
-- The mod reads subtitle data from game memory. A game update can change the address and require a compatibility update.
-- Untranslated lines remain English and can be captured locally for later translation.
-- This beta has not been tested with other launchers, other game versions, or every display resolution.
+## 🗂️ About this repository
 
-## Version
-
-**v1.1.0-beta.1** is the second public beta. The release provides two free choices: a ready-to-install mod ZIP and the editable open-source code. Translation tables and private translation memory are intentionally kept out of both downloads.
+- **Download the mod from [Releases](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases)** (the ZIP). The repository itself holds the readable scripts (`installer/`) so anyone can check them before downloading. The big data files (Khmer lines, patches, vicerpf.exe) are only in the release ZIP.
+- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V2.
+- Scripts in this repository: MIT license (see `LICENSE`). vicerpf: MIT, by Ethan Aldrich. Kantumruy Pro: SIL OFL 1.1.
