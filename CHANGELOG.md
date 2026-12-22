@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.3.1 — 2026-12-22: Lover and police lines
+
+- 985 lines fixed, mostly dialogue.
+- Lovers (including Jason ↔ Lucia) now use បង / អូន the whole line, also in phone texts and social media posts; no more អញ / ឯង or ខ្ញុំ mixed in (299 lines).
+- Police, prison guard and prisoner lines sound more natural (155 lines).
+- More dialogue fixed from the line-by-line review.
+
 ## v4.3 — 2026-12-22: Big dialogue update
 
 - About 9,200 lines improved, mostly dialogue.
