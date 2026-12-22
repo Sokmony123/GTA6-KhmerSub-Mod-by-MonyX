@@ -1,4 +1,4 @@
-﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.1 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.2 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  Vodka Launcher "mods" folder (the same way any vicerpf mod is installed).
 param([ValidateSet("install", "uninstall", "buildonly")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup, [string]$GamePath = "", [string]$ModsPath = "")
@@ -38,7 +38,7 @@ trap {
 Set-Content $Log "" -Encoding utf8
 Write-Host ""
 Write-Host "  ==========================================" -ForegroundColor Cyan
-Write-Host "    GTAVI KhmerSub by MonyX (Fan-Made)  V4.1  ($Mode)" -ForegroundColor Cyan
+Write-Host "    GTAVI KhmerSub by MonyX (Fan-Made)  V4.2  ($Mode)" -ForegroundColor Cyan
 Write-Host "  ==========================================" -ForegroundColor Cyan
 Write-Host ""
 
