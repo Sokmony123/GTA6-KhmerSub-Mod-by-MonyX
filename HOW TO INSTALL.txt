@@ -1,0 +1,32 @@
+GTAVI KhmerSub by MonyX (Fan-Made) V4.2.1 - HOW TO INSTALL
+==========================================================
+
+Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+You need about 25 GB free on the drive with Vodka Launcher's "mods" folder.
+
+INSTALL
+1. Unzip this folder anywhere (for example your Desktop). NOT into the mods folder.
+2. Close the game AND Vodka Launcher.
+3. Double-click "Install Khmer.bat".
+4. Folders:
+   - It asks you to choose 2 folders. Pick the MAIN folders:
+       Step 1: the GTA VI folder, for example  C:\Games\Grand Theft Auto VI
+       Step 2: the Vodka Launcher folder, for example  C:\Games\Vodka Launcher
+     It finds the "game" and "mods" folders inside by itself.
+5. Wait. The bar shows the percent done and the time left (usually 4-7 minutes).
+6. When it says "Installed!", start the game with Vodka Launcher:
+   Settings -> Language -> Khmer
+
+UPDATE LATER
+- Close the game and Vodka Launcher.
+- Double-click "KhmerSub Update.bat" in your Vodka Launcher "mods" folder.
+  It checks for a new version, asks you, then downloads and installs it.
+
+UNINSTALL
+- Close the game and Vodka Launcher, then double-click "Uninstall Khmer.bat".
+
+PROBLEMS?
+- "Windows protected your PC": click More info -> Run anyway.
+- Something failed: read install_log.txt next to Install Khmer.bat. Your game folder is never changed.
+- Wrong or strange translation, ideas for better Khmer words, update news:
+  join our Telegram group  https://t.me/MonyXMod
