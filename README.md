@@ -1,8 +1,10 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.0
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> **V4.0 is a big improvement:** the way people talk is fixed all over the game. Lovers, friends, strangers, elders and enemies now speak the way Khmer people really do, and the swear words and rough words were changed to sound natural. See **What's new in V4.0** below.
+> **V4.1:** loading-screen tips, map mission popups, weapon descriptions and button prompts were rewritten by hand in easy, natural Khmer. See **What's new** below.
+>
+> ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with Vodka Launcher's `mods` folder. Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**.
 
 An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players can understand and enjoy the game. The game doesn't come with Khmer, so we made it ourselves. ❤️
 
@@ -21,7 +23,11 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
    - Voices stay **English**.
    - In Khmer mode, the **Settings menu stays in English** on purpose (easier for most players). The phone settings are Khmer.
 2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with **Vodka Launcher**. Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
-3. **Disk space: keep about 25 GB free** on the drive where Vodka Launcher's `mods` folder is. The game's mod system rebuilds a few big archive files (about **20 GB**) inside that `mods` folder. Your game folder itself is **never** changed.
+3. **The download is small (about 30 MB), but you need about 25 GB free.**
+   - Keep about **25 GB free** on the drive where Vodka Launcher's `mods` folder is, **before** you install.
+   - **Why:** the installer is small, but the game's mod system has to **rebuild a few big game archive files (about 20 GB)** inside that `mods` folder to add the Khmer. The extra space is for that, plus a little room while it works.
+   - Not enough space? The installer stops and changes nothing.
+   - Your game folder itself is **never** changed. Uninstalling removes the rebuilt files and gives the space back.
 4. **Close the game and Vodka Launcher** before installing or uninstalling.
 5. **Don't unzip into Vodka Launcher's `mods` folder.** Unzip anywhere else (for example your Desktop). The installer puts the mod in the right place.
 6. If you used our old **KhmerSubs** box mod (V1), **remove it** first. It draws over this translation and turns the Khmer into strange Latin letters.
@@ -76,6 +82,14 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ---
 
+## ✨ What's new in V4.1
+
+- **Loading-screen tips** (all 101): rewritten in easy, gamer-friendly Khmer. Common game words stay in English (Stats, Focus, Loadout, Tag, App), and tips always say **អ្នក** to the player.
+- **Map mission popups** (223): clearer and more natural, for example "your place" → **ផ្ទះអ្នក**. A few wrong words and typos were fixed too.
+- **Weapon descriptions** (135): rewritten so they read like a gamer would say them. Weapon types gamers know stay in English: **Sniper, Shotgun, SMG, Revolver, Suppressor, Camo**. Shorter phrases so the text doesn't get cut off on the weapon wheel.
+- **Button prompts:** Press = **ចុច**, Hold = **ចុចជាប់**, Release = **លែង**, tap repeatedly = **ចុចញាប់ៗ**.
+- **More mixed lines fixed:** lines that mixed polite អ្នក with rough អញ / ឯង now use one style.
+
 ## ✨ What's new in V4.0
 
 - **Lovers talk like lovers:** a man says **បង** and calls his partner **អូន**, and she does the reverse. Couples no longer say អញ / ហ្អែង to each other, except in a real fight.
@@ -94,7 +108,9 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ## 🚧 Known issues (we're fixing them)
 
-The translation is **understandable** and much better in V4.0, but not perfect yet:
+The translation is **understandable** and much better since V4.0, but not perfect yet:
+
+- Some long Khmer lines can still break in the middle of a word at the end of a line (the game only breaks lines at spaces). We're working on it.
 
 - The game text doesn't say **who is talking to whom**, so in some lines the pronoun or the gender (អា / មី, បង / អូន) can still be wrong.
 - Lines that never say a name may not follow the pronoun table yet.
@@ -151,5 +167,5 @@ A log of each install is written to `install_log.txt` next to the .bat files. Se
 ## 🗂️ About this repository
 
 - **Download the mod from [Releases](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases)** (the ZIP). The repository itself holds the readable scripts (`installer/`) so anyone can check them before downloading. The big data files (Khmer lines, patches, vicerpf.exe) are only in the release ZIP.
-- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V4.0.
+- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V4.1.
 - Scripts in this repository: MIT license (see `LICENSE`). vicerpf: MIT, by Ethan Aldrich. Kantumruy Pro: SIL OFL 1.1.

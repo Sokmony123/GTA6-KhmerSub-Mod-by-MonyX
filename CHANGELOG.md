@@ -1,5 +1,15 @@
 # Changelog
 
+## v4.1 — 2026-12-23: tips, map popups, weapons and buttons
+
+- **Loading-screen tips:** all 101 rewritten by hand in easy, natural Khmer. Common game words stay English (Stats, Focus, Loadout, Tag, App). Tips always say អ្នក to the player.
+- **Map mission popups:** 223 rewritten ("your place" → ផ្ទះអ្នក). Fixed typos (គាង → នាង) and wrong words (Wyman is a car mechanic, not a plane mechanic).
+- **Weapon descriptions:** 135 rewritten. Sniper, Shotgun, SMG, Revolver, Suppressor and Camo stay English. Shorter phrases so text isn't cut off on the weapon wheel.
+- **Button prompts:** ចុច (press), ចុចជាប់ (hold), លែង (release), ចុចញាប់ៗ (tap repeatedly). Help text uses អ្នក.
+- **Mixed pronouns:** about 50 more lines that mixed អ្នក with អញ/ឯង now use one style.
+- **Clearer space warning:** the download is only about 30 MB, but you need about 25 GB free (the mod system rebuilds about 20 GB of game archives in the `mods` folder). Uninstalling gives the space back.
+- Still about 98.6% of the game text in Khmer. Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
 ## v4.0 — 2026-12-22: GTAVI KhmerSub by MonyX (Fan-Made), big improvement
 
 - **New name:** GTAVI KhmerSub by MonyX (Fan-Made).
