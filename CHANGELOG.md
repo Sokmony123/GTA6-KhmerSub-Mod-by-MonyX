@@ -1,5 +1,13 @@
 # Changelog
 
+## v4.2 — 2026-12-22: Story dialogue fixes
+
+- Corrected story lines that had a wrong meaning or sounded unnatural.
+- Replaced old swear words in these lines with natural Khmer street slang.
+- More natural ឯង / ហ្អែង between characters.
+- This is a small update. A bigger dialogue update is coming in V4.3.
+- Only story dialogue changed; menus, fonts and the installer work the same as V4.1. Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
 ## v4.1 — 2026-12-23: tips, map popups, weapons and buttons
 
 - **Loading-screen tips:** all 101 rewritten by hand in easy, natural Khmer. Common game words stay English (Stats, Focus, Loadout, Tag, App). Tips always say អ្នក to the player.

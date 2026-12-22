@@ -1,8 +1,8 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.2
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> **V4.1:** loading-screen tips, map mission popups, weapon descriptions and button prompts were rewritten by hand in easy, natural Khmer. See **What's new** below.
+> **V4.2:** story dialogue fixes: story lines with a wrong meaning or unnatural Khmer were corrected. A small update; a bigger dialogue update is coming in V4.3. See **What's new** below.
 >
 > ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with Vodka Launcher's `mods` folder. Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**.
 
@@ -81,6 +81,13 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V4.2: Story dialogue fixes
+
+- Corrected story lines that had a wrong meaning or sounded unnatural.
+- Replaced old swear words in these lines with natural Khmer street slang.
+- More natural **ឯង / ហ្អែង** between characters.
+- This is a small update. A bigger dialogue update is coming in **V4.3**.
 
 ## ✨ What's new in V4.1
 
@@ -167,5 +174,5 @@ A log of each install is written to `install_log.txt` next to the .bat files. Se
 ## 🗂️ About this repository
 
 - **Download the mod from [Releases](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases)** (the ZIP). The repository itself holds the readable scripts (`installer/`) so anyone can check them before downloading. The big data files (Khmer lines, patches, vicerpf.exe) are only in the release ZIP.
-- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V4.1.
+- **Old V1 (KhmerSubs, the subtitle box overlay)** is no longer updated. Its files (`mod/KhmerSubs`, `tools`, `fonts`) and its v1.0-beta / v1.1 Beta releases stay here for history. If you use it, **remove it** before installing V4.2.
 - Scripts in this repository: MIT license (see `LICENSE`). vicerpf: MIT, by Ethan Aldrich. Kantumruy Pro: SIL OFL 1.1.
