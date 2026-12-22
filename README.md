@@ -2,10 +2,6 @@
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🔞 **Content warning (18+):** this mod translates all of the game's text, including a lot of swear words, insults and adult content, into Khmer. We suggest that players under 18 do not play it. If you play it anyway, you do so at your own responsibility.
->
-> 🔞 **ការព្រមាន (18+)៖** ម៉ូដនេះបកប្រែអត្ថបទទាំងអស់ក្នុងហ្គេម រួមទាំងពាក្យជេរប្រមាថ និងខ្លឹមសារសម្រាប់មនុស្សពេញវ័យជាច្រើន។ យើងណែនាំថា អ្នកដែលមានអាយុក្រោម 18 ឆ្នាំ មិនគួរលេងទេ។ បើលេង សូមទទួលខុសត្រូវដោយខ្លួនឯង។
-
 > **V4.3.1:** 985 more lines fixed: lovers now say **បង / អូន** all the way through (also Jason ↔ Lucia, and in texts and social posts), police / prison guard / prisoner lines sound natural, and more dialogue from the review. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.3:** the big dialogue update: about 9,200 lines improved, mostly dialogue. More natural swear words and insults, more natural ឯង / ហ្អែង between characters, and wrong meanings fixed in many story lines. Already on V4.2.1? Just double-click **KhmerSub Update.bat** in your `mods` folder.
