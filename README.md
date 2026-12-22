@@ -1,7 +1,11 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.2
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.2.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> **V4.2.1:** easier installer (you pick the main GTA VI / Vodka Launcher folder and it finds the right folders inside, shows % and time left, English only) and a new **KhmerSub Update.bat** to update with one click. The Khmer text is the same as V4.2, plus a short Telegram reminder on the start-up health warning screen.
+>
+> 💬 **Join our Telegram group: [t.me/MonyXMod](https://t.me/MonyXMod)**: report wrong translations, suggest better Khmer words, get update news.
+>
 > **V4.2:** story dialogue fixes: story lines with a wrong meaning or unnatural Khmer were corrected. A small update; a bigger dialogue update is coming in V4.3. See **What's new** below.
 >
 > ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with Vodka Launcher's `mods` folder. Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**.
@@ -40,22 +44,24 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
 1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
 2. Close the game and Vodka Launcher.
 3. Double-click **`Install Khmer.bat`**.
-4. **You choose the folders yourself** (nothing is searched automatically):
-   - **Step 1 of 2:** choose your GTA VI **`game`** folder (the one that has `game_scarlett_master.exe`).
-   - **Step 2 of 2:** choose the **`mods`** folder inside your Vodka Launcher folder.
-   - Picked the wrong folder? It tells you (in Khmer and English) and lets you choose again. **Cancel** = nothing changes.
-5. It checks the game version and your free space, reads **your own game's** text, puts the Khmer in, and installs it. On most PCs it takes **2-5 minutes**. At the end, a message says **Installed ✅**.
+4. **Finding the folders (easy):**
+   - It asks you to choose 2 folders. **Choose the main folders; you don't need to find the inner ones:**
+     - **Step 1 of 2:** the folder where GTA VI is installed, for example `C:\Games\Grand Theft Auto VI`. It finds the `game` folder inside by itself.
+     - **Step 2 of 2:** your Vodka Launcher folder, for example `C:\Games\Vodka Launcher`. It finds the `mods` folder inside by itself.
+   - Wrong folder? It tells you and lets you choose again. **Cancel** = nothing changes.
+5. It checks the game version and your free space, reads **your own game's** text, puts the Khmer in, and installs it. A bar shows the **percent done and the time left**, so you can see it is not stuck. On most PCs it takes **4-7 minutes**. At the end, a message says **Installed!** and our Telegram group opens in your browser.
 6. Start the game with Vodka Launcher → **Settings → Language → Khmer** 🎉
-
 **Windows warning?** If Windows shows "Windows protected your PC", click **More info → Run anyway**. This happens with any downloaded `.bat` file.
 
 ## ❌ Uninstall
 
-Close the game and Vodka Launcher, then double-click **`Uninstall Khmer.bat`** and choose the same 2 folders. The game goes back to normal (Italian included).
+Close the game and Vodka Launcher, then double-click **`Uninstall Khmer.bat`** (it finds or asks for the same 2 folders). The game goes back to normal (Italian included).
 
 ## 🔄 Update from an older version
 
-Download the new ZIP and run its `Install Khmer.bat`. It replaces the old version by itself.
+**Easiest (V4.2.1 and newer):** close the game and Vodka Launcher, then double-click **`KhmerSub Update.bat`** in your Vodka Launcher `mods` folder. It checks GitHub for a newer version. If there is one, it asks you, downloads it, and installs it with the same folders. If not, it says you have the newest version.
+
+**Or by hand:** download the new ZIP and run its `Install Khmer.bat`. It replaces the old version by itself.
 
 ---
 
@@ -68,7 +74,9 @@ We have nothing to hide. **Scan it as much as you want:**
   - `Install Khmer.bat` / `Uninstall Khmer.bat`: 5 lines each, they only start `files\installer.ps1`
   - `files\installer.ps1`: the installer (PowerShell, built into Windows)
   - `files\KhmerBuilder.cs`: the code that puts the Khmer into the game text
-- The installer **never** touches your game folder, never searches your PC, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only writes into the Vodka Launcher `mods` folder **you choose**, the same way any mod does.
+  - `files\update.ps1`: the update checker (copied to `mods\KhmerSub-by-MonyX\` and started by `KhmerSub Update.bat`)
+- The installer **never** touches your game folder, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only looks inside the 2 folders **you choose** (never anywhere else on your PC), and only writes into the Vodka Launcher `mods` folder, the same way any mod does. At the end it opens our Telegram link in your browser.
+- `KhmerSub Update.bat` connects **only** to this project's GitHub releases, and downloads only after you click **Yes**.
 - `files\vicerpf\vicerpf.exe` is the official, open-source **vicerpf 0.7.0** (MIT license), unchanged. Compare its SHA-256 with the official release list (`SHA256SUMS`) at <https://github.com/0x000NULL/vicerpf/releases>:
 
   ```

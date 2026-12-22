@@ -1,5 +1,13 @@
 # Changelog
 
+## v4.2.1 — 2026-12-22: Easier install + one-click updates
+
+- **The installer is English only** (messages and windows), so it is easy for everyone to read.
+- **Easier folders:** pick the main folder (for example `C:\Games\Grand Theft Auto VI` or `C:\Games\Vodka Launcher`) and it finds the `game` and `mods` folders inside (it never searches anywhere else).
+- **Shows progress:** percent done, the current step and the time left, so you know it is not stuck.
+- **KhmerSub Update.bat** is added to your Vodka Launcher `mods` folder. Double-click it to check for a newer version; it asks first, then downloads and installs it with the same folders.
+- **Telegram group:** [t.me/MonyXMod](https://t.me/MonyXMod) opens after installing, and a short reminder appears on the start-up health warning screen in Khmer mode. Report wrong translations and suggest better Khmer words there.
+- The rest of the Khmer text is the same as V4.2.
 ## v4.2 — 2026-12-22: Story dialogue fixes
 
 - Corrected story lines that had a wrong meaning or sounded unnatural.
@@ -8,7 +16,7 @@
 - This is a small update. A bigger dialogue update is coming in V4.3.
 - Only story dialogue changed; menus, fonts and the installer work the same as V4.1. Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
 
-## v4.1 — 2026-12-23: tips, map popups, weapons and buttons
+## v4.1 — 2026-12-22: tips, map popups, weapons and buttons
 
 - **Loading-screen tips:** all 101 rewritten by hand in easy, natural Khmer. Common game words stay English (Stats, Focus, Loadout, Tag, App). Tips always say អ្នក to the player.
 - **Map mission popups:** 223 rewritten ("your place" → ផ្ទះអ្នក). Fixed typos (គាង → នាង) and wrong words (Wyman is a car mechanic, not a plane mechanic).
