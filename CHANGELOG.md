@@ -1,5 +1,14 @@
 # Changelog
 
+## v4.3 — 2026-12-22: Big dialogue update
+
+- About 9,200 lines improved, mostly dialogue.
+- More natural swear words and insults.
+- More natural ឯង / ហ្អែង between characters.
+- Wrong meanings fixed in many story lines.
+- More dialogue updates will come in later versions.
+- The installer is the same as V4.2.1 (English, easier folders, progress, KhmerSub Update.bat, Telegram), with a better time-left estimate and a clearer free-space message.
+
 ## v4.2.1 — 2026-12-22: Easier install + one-click updates
 
 - **The installer is English only** (messages and windows), so it is easy for everyone to read.
