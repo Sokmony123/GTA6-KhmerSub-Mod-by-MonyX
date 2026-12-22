@@ -1,7 +1,9 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.3.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.3.2
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> **V4.3.2:** 83 more lines fixed after a rule check of the translation. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
 > **V4.3.1:** 985 more lines fixed: lovers now say **បង / អូន** all the way through (also Jason ↔ Lucia, and in texts and social posts), police / prison guard / prisoner lines sound natural, and more dialogue from the review. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.3:** the big dialogue update: about 9,200 lines improved, mostly dialogue. More natural swear words and insults, more natural ឯង / ហ្អែង between characters, and wrong meanings fixed in many story lines. Already on V4.2.1? Just double-click **KhmerSub Update.bat** in your `mods` folder.
@@ -93,6 +95,11 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V4.3.2: Rule check fixes
+
+- **83 lines fixed** after a rule check of the translation (pronouns and word choices checked against our style rules).
+- Everything else is the same as V4.3.1.
 
 ## ✨ What's new in V4.3.1: Lover and police lines
 
