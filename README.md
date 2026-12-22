@@ -1,7 +1,13 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.3
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.3.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> 🔞 **Content warning (18+):** this mod translates all of the game's text, including a lot of swear words, insults and adult content, into Khmer. We suggest that players under 18 do not play it. If you play it anyway, you do so at your own responsibility.
+>
+> 🔞 **ការព្រមាន (18+)៖** ម៉ូដនេះបកប្រែអត្ថបទទាំងអស់ក្នុងហ្គេម រួមទាំងពាក្យជេរប្រមាថ និងខ្លឹមសារសម្រាប់មនុស្សពេញវ័យជាច្រើន។ យើងណែនាំថា អ្នកដែលមានអាយុក្រោម 18 ឆ្នាំ មិនគួរលេងទេ។ បើលេង សូមទទួលខុសត្រូវដោយខ្លួនឯង។
+
+> **V4.3.1:** 985 more lines fixed: lovers now say **បង / អូន** all the way through (also Jason ↔ Lucia, and in texts and social posts), police / prison guard / prisoner lines sound natural, and more dialogue from the review. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
 > **V4.3:** the big dialogue update: about 9,200 lines improved, mostly dialogue. More natural swear words and insults, more natural ឯង / ហ្អែង between characters, and wrong meanings fixed in many story lines. Already on V4.2.1? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.2.1:** easier installer (you pick the main GTA VI / Vodka Launcher folder and it finds the right folders inside, shows % and time left, English only) and a new **KhmerSub Update.bat** to update with one click. The Khmer text is the same as V4.2, plus a short Telegram reminder on the start-up health warning screen.
@@ -91,6 +97,13 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V4.3.1: Lover and police lines
+
+- **985 lines fixed**, mostly dialogue.
+- **Lovers:** couples (including **Jason ↔ Lucia**) now use **បង / អូន** the whole line, also in phone texts and social media posts. No more អញ / ឯង or ខ្ញុំ mixed in.
+- **Police, prison guards and prisoners** talk more naturally.
+- More dialogue fixed from the line-by-line review.
 
 ## ✨ What's new in V4.3: Big dialogue update
 
