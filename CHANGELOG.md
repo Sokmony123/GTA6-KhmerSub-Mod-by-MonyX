@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.3.2 — 2026-12-22: Rule check fixes
+
+- 83 lines fixed after a rule check of the translation (pronouns and word choices checked against our style rules).
+- Everything else is the same as V4.3.1.
+
 ## v4.3.1 — 2026-12-22: Lover and police lines
 
 - 985 lines fixed, mostly dialogue.
