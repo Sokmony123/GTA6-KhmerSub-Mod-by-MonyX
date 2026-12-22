@@ -1,9 +1,9 @@
-﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.2.1 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.3 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  Vodka Launcher "mods" folder (the same way any vicerpf mod is installed).
 param([ValidateSet("install", "uninstall", "buildonly")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup, [string]$GamePath = "", [string]$ModsPath = "")
 $ErrorActionPreference = "Stop"
-$Version  = "4.2.1"
+$Version  = "4.3"
 $Telegram = "https://t.me/MonyXMod"
 $Title    = "GTAVI KhmerSub by MonyX (Fan-Made) V$Version"
 $Files = $PSScriptRoot
@@ -29,7 +29,7 @@ function Pick($desc) {
 }
 
 # ---------- progress: percent + time left (each step has a weight = its usual seconds) ----------
-$Steps = [ordered]@{ read = 70; fonts = 20; build = 100; check = 25; install = 150 }
+$Steps = [ordered]@{ read = 12; fonts = 5; build = 5; check = 10; install = 200 }   # measured on the owner's PC (V4.2.1 real installs, 2026-12-22); other PCs scale by the real speed
 if ($Mode -eq "buildonly") { $Steps.Remove("check"); $Steps.Remove("install") }
 $script:T0 = Get-Date; $script:DoneW = 0; $script:StepName = ""; $script:StepW = 0; $script:StepT = Get-Date
 $TotalW = ($Steps.Values | Measure-Object -Sum).Sum
@@ -162,7 +162,8 @@ $free = [math]::Round((Get-PSDrive ($mods.Substring(0, 1))).Free / 1GB, 1)
 $have = 0; $r = Join-Path $mods "rpf"
 if (Test-Path $r) { $have = [math]::Round(((Get-ChildItem $r -Recurse -File | Measure-Object Length -Sum).Sum) / 1GB, 1) }
 $need = [math]::Max(5, 25 - $have)
-Say "Free space on drive $($mods.Substring(0,1)): $free GB (needs about $need GB)"
+$why = if ($have -ge 1) { " - the $have GB of game archives already in the mods folder get reused" } else { " - about 20 GB of it is the rebuilt game archives, uninstall gives it back" }
+Say "Free space on drive $($mods.Substring(0,1)): $free GB (needs about $need GB$why)"
 if ($Mode -ne "buildonly" -and $free -lt $need) {
     Fail "Not enough disk space: about $need GB free is needed on drive $($mods.Substring(0,1)): (you have $free GB)."
 }
