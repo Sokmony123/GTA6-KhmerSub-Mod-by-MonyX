@@ -1,7 +1,9 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.4
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.5
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> **V4.5:** over **10,000 more lines improved**: swear words fixed by feeling (Damn, old swear words, dickhead, son of a bitch), car and motorbike menu words, "live", country club and phone spelling. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
 > **V4.4:** the review update: **6,613 lines improved** since V4.3.2 (gang / street talk, story dialogue, civilians, objectives, phone and social posts, police and more). Popups in the installer and updater now always open in front. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder. See **What's new in V4.4** below.
 >
 > **V4.3.2:** 83 more lines fixed after a rule check of the translation. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
@@ -97,6 +99,18 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V4.5: Swear words and car menus
+
+- **Over 10,000 Khmer lines improved** since V4.4.
+- **Swear words fixed by feeling:**
+  - "Damn" now fits the moment: អូហូ (impressed), អូយ (sympathy), យី / ហ៊ើយ (annoyed), ជុយ (teasing), ចុយម្រាយ only for real anger.
+  - Old swear words (ចុយម៉ែ, ចង្រៃយ៍, ចោលម្សៀត) replaced with today's slang.
+  - Insults cleaned up: dickhead = អាថោកទាប, son of a bitch = អាកូនឆ្កែ, dick = ក្ត.
+- **Car and motorbike menu words fixed:** rims, headlights, performance, handling, respray and more.
+- **"live", country music and country club fixed.**
+- **Phone spelling fixed** (ទូរសព្ទ).
+- 338 of 1,533 review files are reviewed so far. The translation is still not 100% perfect.
 
 ## ✨ What's new in V4.4: Review update
 
