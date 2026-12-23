@@ -1,5 +1,17 @@
 # Changelog
 
+## v4.5 — 2026-12-23: Swear words and car menus
+
+- 10,050 lines improved since V4.4.
+- "Damn" now fits the moment: អូហូ (impressed), អូយ (sympathy), យី / ហ៊ើយ (annoyed), ជុយ (teasing), ចុយម្រាយ only for real anger.
+- Old swear words (ចុយម៉ែ, ចង្រៃយ៍, ចោលម្សៀត) replaced with today's slang.
+- Insults cleaned up: dickhead = អាថោកទាប, son of a bitch = អាកូនឆ្កែ, dick = ក្ត.
+- Car and motorbike menu words fixed (rims = យ៉ាន់, headlights, performance, handling, respray and more).
+- "live", country music and country club (ក្លឹបហ្គោល) fixed.
+- Phone spelling fixed (ទូរសព្ទ).
+- 338 of 1,533 review files reviewed so far. The translation is still not 100% perfect.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
 ## v4.4 — 2026-12-23: Review update
 
 - 6,613 lines improved since V4.3.2: gang / street talk 1,625, story / mission dialogue 1,338, civilians 685, mission objectives 664, social media / phone 659, mixed UI / descriptions / posts 538, story cutscenes 414, police / dispatch 405, UI / items / names 182, minigames 103.
