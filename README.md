@@ -2,7 +2,9 @@
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> **V4.5.1:** over **10,000 more lines improved**: swear words fixed by feeling (Damn, old swear words, dickhead, son of a bitch), car and motorbike menu words, "live", country club and phone spelling. Gun and car names no longer show random Khmer text, and the weapon stats are fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> **V4.5.1:** gun and car names fixed (some showed random Khmer text from other lines), car model names now stay English, and the weapon stats are fixed (កម្លាំងបាញ់, បាញ់ចំ, ការបញ្ជា, ចម្ងាយបាញ់). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V4.5:** over **10,000 more lines improved**: swear words fixed by feeling (Damn, old swear words, dickhead, son of a bitch), car and motorbike menu words, "live", country club and phone spelling. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.4:** the review update: **6,613 lines improved** since V4.3.2 (gang / street talk, story dialogue, civilians, objectives, phone and social posts, police and more). Popups in the installer and updater now always open in front. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder. See **What's new in V4.4** below.
 >
@@ -100,7 +102,14 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ---
 
-## ✨ What's new in V4.5.1: Swear words and car menus
+## ✨ What's new in V4.5.1: Gun names, car names and weapon stats
+
+- **Gun and car names fixed:** 51 gun names (like Girardi ES9) and 655 vehicle names showed random Khmer text from other lines. They now show their real names.
+- **Car model names stay English** (Dodo, Mallard, Intruder...). Car descriptions are still Khmer.
+- **Weapon stats fixed:** កម្លាំងបាញ់ (Damage), បាញ់ចំ (Accuracy), ការបញ្ជា (Handling), ចម្ងាយបាញ់ (Range).
+- **Golf clubs:** ដំបងវាយកូនហ្គោល, ដំបងហ្គោល Driver / Iron / Wedge.
+
+## ✨ What's new in V4.5: Swear words and car menus
 
 - **Over 10,000 Khmer lines improved** since V4.4.
 - **Swear words fixed by feeling:**
@@ -110,9 +119,6 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 - **Car and motorbike menu words fixed:** rims, headlights, performance, handling, respray and more.
 - **"live", country music and country club fixed.**
 - **Phone spelling fixed** (ទូរសព្ទ).
-- **Gun and car names fixed:** some gun names (like Girardi ES9) and car names showed random Khmer text from other lines. They now show their real names in English.
-- **Car model names stay English** (Dodo, Mallard, Intruder...). Car descriptions are still Khmer.
-- **Weapon stats fixed:** កម្លាំងបាញ់ (Damage), បាញ់ចំ (Accuracy), ការបញ្ជា (Handling), ចម្ងាយបាញ់ (Range).
 - 338 of 1,533 review files are reviewed so far. The translation is still not 100% perfect.
 
 ## ✨ What's new in V4.4: Review update
