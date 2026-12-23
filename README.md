@@ -1,7 +1,9 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.3.2
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.4
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> **V4.4:** the review update: **6,613 lines improved** since V4.3.2 (gang / street talk, story dialogue, civilians, objectives, phone and social posts, police and more). Popups in the installer and updater now always open in front. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder. See **What's new in V4.4** below.
+>
 > **V4.3.2:** 83 more lines fixed after a rule check of the translation. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.3.1:** 985 more lines fixed: lovers now say **បង / អូន** all the way through (also Jason ↔ Lucia, and in texts and social posts), police / prison guard / prisoner lines sound natural, and more dialogue from the review. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
@@ -95,6 +97,43 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V4.4: Review update
+
+In this version, Gemini reviewed the translation again. Claude then checked every line Gemini changed and gave it a rating.
+
+📊 **Test results (24 random files, 7,200 lines):**
+- Gemini changed 1,046 lines and was right 95% of the time.
+- Claude found 53 wrong lines and fixed all of them.
+- 269 of 1,533 review files (about 18%) are reviewed so far; the rest are still in progress.
+
+**What we improved since V4.3.2: 6,613 lines**
+
+| Kind of line | Lines improved |
+|---|---|
+| Gang / street talk | 1,625 |
+| Story / mission dialogue | 1,338 |
+| Civilians / ambient | 685 |
+| Mission objectives / help | 664 |
+| Social media / phone | 659 |
+| Mixed (UI, descriptions, posts) | 538 |
+| Story / cutscenes | 414 |
+| Police / dispatch | 405 |
+| UI / items / names | 182 |
+| Minigames | 103 |
+
+- Reviews done since V4.3.2: more dialogue batches, a story batch, club dancer lines, the Objectives review, and the 24-file test above.
+- "Bitch" now follows a clear rule: to a man = អាញី, to a woman = មីឆ្កែ / មីចង្រៃ, and when you can't tell = អាឆ្កែ (no more guessing a woman).
+- **Installer and updater:** popups (like "Installed!") now always open in front. Before, they could hide behind the black window, so it looked stuck.
+- Still tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
+🚀 **Larp More Better launcher: planned.** We want KhmerSub to work on Larp More Better too. Right now it's not possible: we tested it, and the mod loader can't attach to the game under Larp More Better. This is a known problem that other modders have too, and a fix is being worked on by the loader's developers. When a fixed loader is out, we'll test it and update KhmerSub. Until then, please use **Vodka Launcher**.
+
+⚠️ **Please note:** even after Claude's check, the translation is not 100% perfect. There may still be wrong words or meanings.
+
+🛠️ **See a wrong translation?** Report it in our Telegram group: [t.me/MonyXMod](https://t.me/MonyXMod). Please send: the English line + the wrong Khmer line + a screenshot (if you have one).
+
+Thank you for your support 🙏
 
 ## ✨ What's new in V4.3.2: Rule check fixes
 
