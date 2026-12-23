@@ -1,9 +1,9 @@
-﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.3.2 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V4.4 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  Vodka Launcher "mods" folder (the same way any vicerpf mod is installed).
 param([ValidateSet("install", "uninstall", "buildonly")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup, [string]$GamePath = "", [string]$ModsPath = "")
 $ErrorActionPreference = "Stop"
-$Version  = "4.3.2"
+$Version  = "4.4"
 $Telegram = "https://t.me/MonyXMod"
 $Title    = "GTAVI KhmerSub by MonyX (Fan-Made) V$Version"
 $Files = $PSScriptRoot
@@ -11,21 +11,26 @@ $Root  = Split-Path $Files -Parent
 $V     = Join-Path $Files "vicerpf\vicerpf.exe"
 $Log   = Join-Path $Root "install_log.txt"
 $Work  = Join-Path $env:TEMP "GTA6_Khmer_work"
-Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 
 function Say($m, $color = "Gray") { Write-Host $m -ForegroundColor $color; Add-Content $Log ("{0}  {1}" -f (Get-Date -Format "HH:mm:ss"), $m) -Encoding utf8 }
+function OnTop {   # an invisible always-on-top owner, so popups never open hidden behind the console window
+    $f = New-Object System.Windows.Forms.Form
+    $f.TopMost = $true; $f.ShowInTaskbar = $false; $f.StartPosition = "CenterScreen"; $f.Opacity = 0; $f.Size = New-Object System.Drawing.Size(1, 1)
+    $f.Show(); $f.Activate(); return $f
+}
 function Popup($msg, $icon = "Information") {
     if ($NoPopup) { return }
-    [void][System.Windows.Forms.MessageBox]::Show($msg, $Title, "OK", $icon)
+    $o = OnTop; try { [void][System.Windows.Forms.MessageBox]::Show($o, $msg, $Title, "OK", $icon) } finally { $o.Dispose() }
 }
 function Ask($msg) {   # Yes / No question; with -NoPopup the answer is always Yes
     if ($NoPopup) { return $true }
-    return ([System.Windows.Forms.MessageBox]::Show($msg, $Title, "YesNo", "Question") -eq "Yes")
+    $o = OnTop; try { return ([System.Windows.Forms.MessageBox]::Show($o, $msg, $Title, "YesNo", "Question") -eq "Yes") } finally { $o.Dispose() }
 }
 function Fail($msg) { Write-Host ""; Say "ERROR: $msg" Red; Popup $msg "Error"; exit 1 }
 function Pick($desc) {
     $d = New-Object System.Windows.Forms.FolderBrowserDialog; $d.Description = $desc
-    if ($d.ShowDialog() -eq "OK") { return $d.SelectedPath } else { return $null }
+    $o = OnTop; try { if ($d.ShowDialog($o) -eq "OK") { return $d.SelectedPath } else { return $null } } finally { $o.Dispose() }
 }
 
 # ---------- progress: percent + time left (each step has a weight = its usual seconds) ----------
