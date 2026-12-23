@@ -9,10 +9,15 @@ $Telegram = "https://t.me/MonyXMod"
 $Here     = $PSScriptRoot
 $Mods     = Split-Path $Here -Parent
 $Title    = "GTAVI KhmerSub by MonyX (Fan-Made) - Update"
-Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-function Msg($m, $icon = "Information") { [void][System.Windows.Forms.MessageBox]::Show($m, $Title, "OK", $icon) }
-function Ask($m) { return ([System.Windows.Forms.MessageBox]::Show($m, $Title, "YesNo", "Question") -eq "Yes") }
+function OnTop {   # an invisible always-on-top owner, so popups never open hidden behind the console window
+    $f = New-Object System.Windows.Forms.Form
+    $f.TopMost = $true; $f.ShowInTaskbar = $false; $f.StartPosition = "CenterScreen"; $f.Opacity = 0; $f.Size = New-Object System.Drawing.Size(1, 1)
+    $f.Show(); $f.Activate(); return $f
+}
+function Msg($m, $icon = "Information") { $o = OnTop; try { [void][System.Windows.Forms.MessageBox]::Show($o, $m, $Title, "OK", $icon) } finally { $o.Dispose() } }
+function Ask($m) { $o = OnTop; try { return ([System.Windows.Forms.MessageBox]::Show($o, $m, $Title, "YesNo", "Question") -eq "Yes") } finally { $o.Dispose() } }
 function Ver($s) { $s = ($s -replace '^[^\d]*', '') -replace '[^\d\.].*$', ''; if (($s -split '\.').Count -lt 2) { $s += ".0" }; try { return [version]$s } catch { return [version]"0.0" } }
 
 Write-Host ""
