@@ -1,6 +1,14 @@
 # Changelog
 
-## v4.5.1 — 2026-12-23: Swear words and car menus
+## v4.5.1 — 2026-12-23: Gun names, car names and weapon stats
+
+- Gun and car names fixed: 51 gun names (like Girardi ES9) and 655 vehicle names showed random Khmer text from other lines, because the game's Italian files point them at a missing text page. They now show their real names.
+- Car model names stay English (Dodo, Mallard, Intruder...); car descriptions stay Khmer.
+- Weapon stats fixed: Damage = កម្លាំងបាញ់, Accuracy = បាញ់ចំ, Handling = ការបញ្ជា, Range = ចម្ងាយបាញ់.
+- Golf clubs: ដំបងវាយកូនហ្គោល, ដំបងហ្គោល Driver / Iron / Wedge.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
+## v4.5 — 2026-12-23: Swear words and car menus
 
 - 10,050 lines improved since V4.4.
 - "Damn" now fits the moment: អូហូ (impressed), អូយ (sympathy), យី / ហ៊ើយ (annoyed), ជុយ (teasing), ចុយម្រាយ only for real anger.
@@ -9,9 +17,6 @@
 - Car and motorbike menu words fixed (rims = យ៉ាន់, headlights, performance, handling, respray and more).
 - "live", country music and country club (ក្លឹបហ្គោល) fixed.
 - Phone spelling fixed (ទូរសព្ទ).
-- Gun and car names fixed: 51 gun names (like Girardi ES9) and 655 vehicle names showed random Khmer text from other lines, because the game's Italian files point them at a missing text page. They now show their real names.
-- Car model names stay English (Dodo, Mallard, Intruder...); car descriptions stay Khmer.
-- Weapon stats fixed: Damage = កម្លាំងបាញ់, Accuracy = បាញ់ចំ, Handling = ការបញ្ជា, Range = ចម្ងាយបាញ់.
 - 338 of 1,533 review files reviewed so far. The translation is still not 100% perfect.
 - Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
 
