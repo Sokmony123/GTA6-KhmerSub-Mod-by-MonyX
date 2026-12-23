@@ -1,4 +1,4 @@
-GTAVI KhmerSub by MonyX (Fan-Made) V4.3.2 - HOW TO INSTALL
+GTAVI KhmerSub by MonyX (Fan-Made) V4.4 - HOW TO INSTALL
 ==========================================================
 
 Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
