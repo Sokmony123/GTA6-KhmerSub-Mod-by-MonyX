@@ -1,5 +1,15 @@
 # Changelog
 
+## v4.4 — 2026-12-23: Review update
+
+- 6,613 lines improved since V4.3.2: gang / street talk 1,625, story / mission dialogue 1,338, civilians 685, mission objectives 664, social media / phone 659, mixed UI / descriptions / posts 538, story cutscenes 414, police / dispatch 405, UI / items / names 182, minigames 103.
+- Gemini reviewed the translation again and Claude checked every line Gemini changed. Test on 24 random files (7,200 lines): Gemini changed 1,046 lines and was right 95% of the time; Claude found 53 wrong lines and fixed all of them.
+- 269 of 1,533 review files (about 18%) are reviewed so far; the rest are still in progress. The translation is still not 100% perfect.
+- "Bitch": to a man = អាញី, to a woman = មីឆ្កែ / មីចង្រៃ, gender unknown = អាឆ្កែ.
+- Installer and updater popups now always open in front of the black window (before, "Installed!" could hide behind it and the window looked stuck).
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+- Larp More Better launcher: planned, but not possible yet. The mod loader can't attach to the game under Larp More Better (a known problem other modders have too). We'll update when a fixed loader is out; use Vodka Launcher for now.
+
 ## v4.3.2 — 2026-12-22: Rule check fixes
 
 - 83 lines fixed after a rule check of the translation (pronouns and word choices checked against our style rules).
