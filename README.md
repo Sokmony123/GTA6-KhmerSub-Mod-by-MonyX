@@ -1,13 +1,15 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.0
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.0.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> 🚨 **V5.0.1: urgent update, please install it.** Fixes words that were used for the **wrong person** (**បង / អូន** mixed up, or mixed with **ហ្អែង**). **13,489 Khmer lines fixed** since V5.0 in total, and sound notes in dialogue (like [laughs]) are now in Khmer. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
 > **V5.0:** the **full review is finished**: all 1,618 review files were checked, and **43,496 Khmer lines** were improved since V4.5.1. More natural dialogue and pronouns, and weapon menu words fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > ⚠️ **Please read: the translation is still not perfect.** The review was done with AI: **Gemini**, guided by **Claude**. AI makes mistakes, and even Claude is not perfect, but we keep working to make every line as accurate as possible.
-> - **Known pronoun problem:** some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. We're fixing this for the next update. Please kindly wait for the next review. 🙏
+> - **Known pronoun problem:** some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. **V5.0.1 fixes many of these.** If you still see one, please send us a screenshot. 🙏
 >
-> ⚠️ **សូមអាន៖ ការបកប្រែនៅមិនទាន់ល្អឥតខ្ចោះទេ។** ការ Review ធ្វើដោយ AI គឺ **Gemini** ដែលមាន **Claude** ជាអ្នកណែនាំ។ AI អាចខុសបាន ហើយសូម្បីតែ Claude ក៏មិនល្អឥតខ្ចោះដែរ ប៉ុន្តែយើងនៅតែព្យាយាមធ្វើឲ្យត្រឹមត្រូវបំផុត។ នៅមានបញ្ហាខ្លះ៖ ពាក្យ **បង / អូន** ប្រើខុសមនុស្ស ឬលាយជាមួយ **ហ្អែង**។ យើងកំពុងកែវានៅ Update បន្ទាប់ សូមរង់ចាំការ Review បន្តិច។ 🙏
+> ⚠️ **សូមអាន៖ ការបកប្រែនៅមិនទាន់ល្អឥតខ្ចោះទេ។** ការ Review ធ្វើដោយ AI គឺ **Gemini** ដែលមាន **Claude** ជាអ្នកណែនាំ។ AI អាចខុសបាន ហើយសូម្បីតែ Claude ក៏មិនល្អឥតខ្ចោះដែរ ប៉ុន្តែយើងនៅតែព្យាយាមធ្វើឲ្យត្រឹមត្រូវបំផុត។ នៅមានបញ្ហាខ្លះ៖ ពាក្យ **បង / អូន** ប្រើខុសមនុស្ស ឬលាយជាមួយ **ហ្អែង**។ **V5.0.1 បានកែភាគច្រើនរួចហើយ** បើនៅឃើញទៀត សូមផ្ញើរូបថតអេក្រង់មកយើង។ 🙏
 >
 > **V4.5.1:** gun and car names fixed (some showed random Khmer text from other lines), car model names now stay English, and the weapon stats are fixed (កម្លាំងបាញ់, បាញ់ចំ, ការបញ្ជា, ចម្ងាយបាញ់). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -242,7 +244,7 @@ The translation is **understandable** and much better since V4.0, but not perfec
 - Some long Khmer lines can still break in the middle of a word at the end of a line (the game only breaks lines at spaces). We're working on it.
 
 - The game text doesn't say **who is talking to whom**, so in some lines the pronoun or the gender (អា / មី, បង / អូន) can still be wrong.
-- Some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. We're fixing this for the next update.
+- Some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. V5.0.1 fixes many of these; send a screenshot if you still see one.
 - Lines that never say a name may not follow the pronoun table yet.
 - Road signs, station boards and a few lines with no translation yet stay **English**.
 - The translation was made with help from **AI tools** (Gemini, guided by Claude) and checked by MonyX. Even the best AI is not perfect. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
