@@ -4,6 +4,11 @@
 
 > **V5.0:** the **full review is finished**: all 1,618 review files were checked, and **43,496 Khmer lines** were improved since V4.5.1. More natural dialogue and pronouns, and weapon menu words fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
+> ⚠️ **Please read: the translation is still not perfect.** The review was done with AI: **Gemini**, guided by **Claude**. AI makes mistakes, and even Claude is not perfect, but we keep working to make every line as accurate as possible.
+> - **Known pronoun problem:** some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. We're fixing this for the next update. Please kindly wait for the next review. 🙏
+>
+> ⚠️ **សូមអាន៖ ការបកប្រែនៅមិនទាន់ល្អឥតខ្ចោះទេ។** ការ Review ធ្វើដោយ AI គឺ **Gemini** ដែលមាន **Claude** ជាអ្នកណែនាំ។ AI អាចខុសបាន ហើយសូម្បីតែ Claude ក៏មិនល្អឥតខ្ចោះដែរ ប៉ុន្តែយើងនៅតែព្យាយាមធ្វើឲ្យត្រឹមត្រូវបំផុត។ នៅមានបញ្ហាខ្លះ៖ ពាក្យ **បង / អូន** ប្រើខុសមនុស្ស ឬលាយជាមួយ **ហ្អែង**។ យើងកំពុងកែវានៅ Update បន្ទាប់ សូមរង់ចាំការ Review បន្តិច។ 🙏
+>
 > **V4.5.1:** gun and car names fixed (some showed random Khmer text from other lines), car model names now stay English, and the weapon stats are fixed (កម្លាំងបាញ់, បាញ់ចំ, ការបញ្ជា, ចម្ងាយបាញ់). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.5:** over **10,000 more lines improved**: swear words fixed by feeling (Damn, old swear words, dickhead, son of a bitch), car and motorbike menu words, "live", country club and phone spelling. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
@@ -237,9 +242,10 @@ The translation is **understandable** and much better since V4.0, but not perfec
 - Some long Khmer lines can still break in the middle of a word at the end of a line (the game only breaks lines at spaces). We're working on it.
 
 - The game text doesn't say **who is talking to whom**, so in some lines the pronoun or the gender (អា / មី, បង / អូន) can still be wrong.
+- Some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. We're fixing this for the next update.
 - Lines that never say a name may not follow the pronoun table yet.
 - Road signs, station boards and a few lines with no translation yet stay **English**.
-- The translation was made with help from **AI tools** (Gemini free tier) and checked by MonyX. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
+- The translation was made with help from **AI tools** (Gemini, guided by Claude) and checked by MonyX. Even the best AI is not perfect. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
 
 Found a bad line? Open an **Issue** with a **screenshot** and what it should say. Thank you! 🙏
 
