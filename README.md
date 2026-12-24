@@ -1,7 +1,9 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V4.5.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.0
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> **V5.0:** the **full review is finished**: all 1,618 review files were checked, and **43,495 Khmer lines** were improved since V4.5.1. More natural dialogue and pronouns, and weapon menu words fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
 > **V4.5.1:** gun and car names fixed (some showed random Khmer text from other lines), car model names now stay English, and the weapon stats are fixed (កម្លាំងបាញ់, បាញ់ចំ, ការបញ្ជា, ចម្ងាយបាញ់). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.5:** over **10,000 more lines improved**: swear words fixed by feeling (Damn, old swear words, dickhead, son of a bitch), car and motorbike menu words, "live", country club and phone spelling. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
@@ -101,6 +103,19 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.0: Full review finished
+
+- **The whole translation has now been reviewed:** all 1,618 review files (about 485,000 lines) went through the line-by-line review. **43,495 Khmer lines improved** since V4.5.1.
+- Every change was checked before it went in: lines with broken game codes or broken text were blocked, and the risky ones were read by hand.
+- **More natural pronouns:**
+  - A crew member or hustler talking to the boss says **ខ្ញុំ / បង**.
+  - Police and guards no longer say **អញ / ហ្អែង**.
+  - An everyday "please" sounds like real talk (**ជួយ…ផង / …ទៅ**), not stiff **សូម**.
+- **Weapon menu words fixed:** Magazine = **បង់គ្រាប់**, stock = **ស្វាយកាំភ្លើង**, Health = **ឈាម**, Equip = **បំពាក់**, Attachments = **គ្រឿងបំពាក់**, plus Iron Sights, Muzzle Brake, Compensator, Bolt / Break Action and more.
+- Spelling clean-up: hidden invisible characters removed, and ។ removed from game text.
+- Everything from V4.5.1 is still in: real gun and car names, English car model names, weapon stats.
+- The translation is still not 100% perfect. Found a bad line? Tell us in Telegram (see below).
 
 ## ✨ What's new in V4.5.1: Gun names, car names and weapon stats
 
