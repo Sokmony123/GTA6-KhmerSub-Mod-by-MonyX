@@ -1,5 +1,14 @@
 # Changelog
 
+## v5.0 — 2026-12-24: Full review finished
+
+- The full review is finished: all 1,618 review files reviewed. 43,495 Khmer lines improved since V4.5.1.
+- Every change was checked before import (game codes, broken text, pronoun flips); risky lines were read by hand.
+- Pronouns: crew / hustler to the boss = ខ្ញុំ / បង; police and guards never អញ / ហ្អែង; everyday "please" = ជួយ…ផង / …ទៅ.
+- Weapon menu words: Magazine = បង់គ្រាប់, stock = ស្វាយកាំភ្លើង, Health = ឈាម, Equip = បំពាក់, Attachments = គ្រឿងបំពាក់, and more.
+- Hidden invisible characters and ។ removed from game text.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
 ## v4.5.1 — 2026-12-23: Gun names, car names and weapon stats
 
 - Gun and car names fixed: 51 gun names (like Girardi ES9) and 655 vehicle names showed random Khmer text from other lines, because the game's Italian files point them at a missing text page. They now show their real names.
