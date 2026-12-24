@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.0.1 — 2026-12-25: Urgent pronoun fix
+
+- Urgent: fixes words that were used for the wrong person (បង / អូន mixed up, or mixed with ហ្អែង).
+- 13,489 Khmer lines fixed since V5.0 (15 hotfix batches, each checked and approved by MonyX).
+- Sound notes in dialogue (like [laughs]) are now in Khmer.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
+
 ## v5.0 — 2026-12-24: Full review finished
 
 - The full review is finished: all 1,618 review files reviewed. 43,496 Khmer lines improved since V4.5.1.
