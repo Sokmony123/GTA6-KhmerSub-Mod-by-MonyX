@@ -55,6 +55,12 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
 
 ## ✅ Install
 
+### 🎬 Watch how to install (video)
+
+https://github.com/user-attachments/assets/6c2561fd-3418-4f54-925c-3aadb97c7184
+
+Full-quality video: download **How-to-install-KhmerSub.mp4** from the [latest release](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/latest).
+
 1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
 2. Close the game and Vodka Launcher.
 3. Double-click **`Install Khmer.bat`**.
