@@ -2,7 +2,7 @@
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> **V5.0:** the **full review is finished**: all 1,618 review files were checked, and **43,495 Khmer lines** were improved since V4.5.1. More natural dialogue and pronouns, and weapon menu words fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> **V5.0:** the **full review is finished**: all 1,618 review files were checked, and **43,496 Khmer lines** were improved since V4.5.1. More natural dialogue and pronouns, and weapon menu words fixed. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V4.5.1:** gun and car names fixed (some showed random Khmer text from other lines), car model names now stay English, and the weapon stats are fixed (កម្លាំងបាញ់, បាញ់ចំ, ការបញ្ជា, ចម្ងាយបាញ់). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -106,7 +106,7 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ## ✨ What's new in V5.0: Full review finished
 
-- **The whole translation has now been reviewed:** all 1,618 review files (about 485,000 lines) went through the line-by-line review. **43,495 Khmer lines improved** since V4.5.1.
+- **The whole translation has now been reviewed:** all 1,618 review files (about 485,000 lines) went through the line-by-line review. **43,496 Khmer lines improved** since V4.5.1.
 - Every change was checked before it went in: lines with broken game codes or broken text were blocked, and the risky ones were read by hand.
 - **More natural pronouns:**
   - A crew member or hustler talking to the boss says **ខ្ញុំ / បង**.
