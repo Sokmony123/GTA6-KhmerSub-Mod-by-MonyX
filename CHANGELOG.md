@@ -2,7 +2,7 @@
 
 ## v5.0 — 2026-12-24: Full review finished
 
-- The full review is finished: all 1,618 review files reviewed. 43,495 Khmer lines improved since V4.5.1.
+- The full review is finished: all 1,618 review files reviewed. 43,496 Khmer lines improved since V4.5.1.
 - Every change was checked before import (game codes, broken text, pronoun flips); risky lines were read by hand.
 - Pronouns: crew / hustler to the boss = ខ្ញុំ / បង; police and guards never អញ / ហ្អែង; everyday "please" = ជួយ…ផង / …ទៅ.
 - Weapon menu words: Magazine = បង់គ្រាប់, stock = ស្វាយកាំភ្លើង, Health = ឈាម, Equip = បំពាក់, Attachments = គ្រឿងបំពាក់, and more.
