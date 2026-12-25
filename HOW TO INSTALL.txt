@@ -1,29 +1,37 @@
-GTAVI KhmerSub by MonyX (Fan-Made) V5.0.1 - HOW TO INSTALL
-==========================================================
+GTAVI KhmerSub by MonyX (Fan-Made) V5.1 - HOW TO INSTALL
+=========================================================
 
-Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher.
-You need about 25 GB free on the drive with Vodka Launcher's "mods" folder.
+Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher,
+and with Larp More Better 0.8.1 (bin\larp.exe) on one PC.
+You need about 25 GB free on the drive with your launcher's "mods" folder.
 
 INSTALL
 1. Unzip this folder anywhere (for example your Desktop). NOT into the mods folder.
-2. Close the game AND Vodka Launcher.
+2. Close the game AND your launcher (Vodka Launcher or Larp More Better).
 3. Double-click "Install Khmer.bat".
 4. Folders:
    - It asks you to choose 2 folders. Pick the MAIN folders:
        Step 1: the GTA VI folder, for example  C:\Games\Grand Theft Auto VI
-       Step 2: the Vodka Launcher folder, for example  C:\Games\Vodka Launcher
-     It finds the "game" and "mods" folders inside by itself.
+       Step 2: your launcher folder, for example  C:\Games\Vodka Launcher
+               or  C:\Games\Larp More Better
+     It finds the "game" and "mods" folders inside by itself, and tells you which launcher it found.
 5. Wait. The bar shows the percent done and the time left (usually 4-7 minutes).
-6. When it says "Installed!", start the game with Vodka Launcher:
+6. When it says "Installed!", start the game with your launcher:
    Settings -> Language -> Khmer
 
+LARP MORE BETTER
+- Clean Launch must be OFF, or the Khmer is not loaded.
+- Larp More Better needs a fixed mod loader (vicerpf_mods.dll). The installer puts it in the
+  mods folder for you and keeps a backup of the old one. It is unofficial and not signed:
+  mod loader by 0x000NULL, fix by DarthPotato (MIT license, see files\vicerpf_lmb).
+
 UPDATE LATER
-- Close the game and Vodka Launcher.
-- Double-click "KhmerSub Update.bat" in your Vodka Launcher "mods" folder.
+- Close the game and your launcher.
+- Double-click "KhmerSub Update.bat" in your launcher's "mods" folder.
   It checks for a new version, asks you, then downloads and installs it.
 
 UNINSTALL
-- Close the game and Vodka Launcher, then double-click "Uninstall Khmer.bat".
+- Close the game and your launcher, then double-click "Uninstall Khmer.bat".
 
 PROBLEMS?
 - "Windows protected your PC": click More info -> Run anyway.
