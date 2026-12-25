@@ -1,5 +1,15 @@
 # Changelog
 
+## v5.1 — 2026-12-25: Larp More Better support + natural "sorry"
+
+- New: works with **Larp More Better** as well as Vodka Launcher. The installer finds which launcher you picked. On Larp More Better, Clean Launch must be OFF. Tested in the game on one PC only (Larp More Better 0.8.1, GTA VI Xbox build 1.0.2.1).
+- Larp More Better gets a fixed mod loader (`files\vicerpf_lmb\vicerpf_mods.dll`, unofficial: loader v0.2.6 + DarthPotato's fix, MIT, with its LICENSE and THIRD_PARTY_NOTICES.md). If an official loader is there, it is replaced and a backup is kept; an unknown loader is only replaced after you say yes. Vodka Launcher keeps the official loader.
+- 2,348 lines where "sorry" was written as an English sound are now natural Khmer (សុំទោស, សូមអភ័យទោស, សោកស្ដាយ, យ៉ាប់មែន... by meaning).
+- Installer: if the picked folder holds more than one launcher, it lists them and asks you to choose one; the uninstall popup now says "Remove the Khmer from…".
+- Installer and updater: now ask for 25 GB free for updates too (before, an update asked for only about 5 GB, but the new archives are written before the old ones are deleted).
+- `KhmerSub Update.bat` works on Larp More Better too, and an install made with an older version on a Larp More Better folder is moved to the Larp setup on update.
+- Thanks to DarthPotato (loader fix), Ethan Aldrich / 0x000NULL (vicerpf and the mod loader), FrosttysBots (VicePeds) and Tsuda Kageyu (MinHook).
+
 ## v5.0.1 — 2026-12-25: Urgent pronoun fix
 
 - Urgent: fixes words that were used for the wrong person (បង / អូន mixed up, or mixed with ហ្អែង).
