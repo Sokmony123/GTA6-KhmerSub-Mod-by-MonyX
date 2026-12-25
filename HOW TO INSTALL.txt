@@ -1,8 +1,8 @@
-GTAVI KhmerSub by MonyX (Fan-Made) V5.1 - HOW TO INSTALL
+GTAVI KhmerSub by MonyX (Fan-Made) V5.2 - HOW TO INSTALL
 =========================================================
 
-Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Vodka Launcher,
-and with Larp More Better 0.8.1 (bin\larp.exe) on one PC.
+Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Larp More Better 0.8.1
+(bin\larp.exe, recommended) and with Vodka Launcher 0.9.2 (still supported).
 You need about 25 GB free on the drive with your launcher's "mods" folder.
 
 INSTALL
