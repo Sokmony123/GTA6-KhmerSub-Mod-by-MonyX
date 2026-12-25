@@ -1,4 +1,4 @@
-#  GTAVI KhmerSub by MonyX (Fan-Made) - update checker. Started by "KhmerSub Update.bat" in the Vodka Launcher mods folder.
+#  GTAVI KhmerSub by MonyX (Fan-Made) - update checker. Started by "KhmerSub Update.bat" in the launcher's mods folder (Vodka Launcher or Larp More Better).
 #  It only talks to the mod's own GitHub page. When a newer version is there, it asks you first, downloads the
 #  release ZIP, and runs that version's installer with the folders you used before. Your game folder is never changed.
 param([switch]$CheckOnly, [switch]$TestDownload)   # -TestDownload: download + unzip the newest ZIP, install nothing
@@ -46,8 +46,8 @@ if (-not $zip) {
     exit 0
 }
 $mb = [math]::Round($zip.size / 1MB, 1)
-if (-not $TestDownload -and -not (Ask "A newer version is out: $latest (you have V$mine).`n`n$notes`n`nDownload it ($mb MB) and install it now?`n`nClose the game and Vodka Launcher first. It takes about 5-8 minutes and needs the same free space as before.")) { exit 0 }
-if (Get-Process | Where-Object { $_.ProcessName -match '^(vodka|game_scarlett_master)$' }) { Msg "Please close the game AND Vodka Launcher first, then run 'KhmerSub Update.bat' again." "Warning"; exit 1 }
+if (-not $TestDownload -and -not (Ask "A newer version is out: $latest (you have V$mine).`n`n$notes`n`nDownload it ($mb MB) and install it now?`n`nClose the game and your launcher (Vodka Launcher / Larp More Better) first. It takes about 5-8 minutes and needs about 25 GB free on the drive with your mods folder (for a short time).")) { exit 0 }
+if (Get-Process | Where-Object { $_.ProcessName -match '^(game_scarlett_master|vodka|vodka-launcher|larp|larp-znver5|larp-launcher)$' }) { Msg "Please close the game AND your launcher (Vodka Launcher / Larp More Better) first, then run 'KhmerSub Update.bat' again." "Warning"; exit 1 }
 
 # ---------- download with percent + time left ----------
 $tmp = Join-Path $env:TEMP "GTA6_Khmer_update"
