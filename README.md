@@ -1,8 +1,10 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.2
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.2.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.2: politer, more correct Khmer.** **14,840 Khmer lines fixed** since V5.1: a big clean-up of **អញ / ហ្អែង** in lines where the person should speak politely, plus wrong meanings fixed, mostly in social posts. **Larp More Better is now the recommended launcher**; Vodka Launcher (0.9.2) is still supported. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> 🆕 **V5.2.1: more natural "you".** **23,545 Khmer lines fixed** since V5.2: polite and neutral speakers no longer say **ឯង** for "you" (it is left out when the meaning is clear, or it becomes **អ្នក**). **ឯង** stays for kids, jokes and trash-talk, and insults and threats keep **អញ / ហ្អែង**. New wording for lines like "You crossed the line" and an angry "Excuse me?". Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.2: politer, more correct Khmer.** **14,840 Khmer lines fixed** since V5.1: a big clean-up of **អញ / ហ្អែង** in lines where the person should speak politely, plus wrong meanings fixed, mostly in social posts. **Larp More Better is now the recommended launcher**; Vodka Launcher (0.9.2) is still supported. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V5.1: now works with Larp More Better too**, as well as Vodka Launcher. The installer finds which launcher you have. On Larp More Better, **Clean Launch must be OFF**. This is new: it was tested in the game on **one PC only** (Larp More Better 0.8.1, GTA VI Xbox build 1.0.2.1), so please tell us how it works for you. Also: **2,348 lines** where "sorry" was written as an English sound are now natural Khmer (**សុំទោស**, **សូមអភ័យទោស**, **សោកស្ដាយ**, **យ៉ាប់មែន**... by meaning). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -131,6 +133,14 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.2.1: More natural "you"
+
+- **23,545 Khmer lines fixed** since V5.2.
+- **Polite and neutral speakers** no longer say **ឯង** for "you": it is left out when the meaning is clear, or it becomes **អ្នក**.
+- **ឯង stays** for kids, jokes and trash-talk. **Insults and threats keep អញ / ហ្អែង.**
+- New wording for lines like "You crossed the line" and an angry "Excuse me?".
+- The installer and updater work the same as in V5.2.
 
 ## ✨ What's new in V5.2: Politer, more correct Khmer
 
