@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.2 — 2026-12-25: Politer, more correct Khmer
+
+- 14,840 Khmer lines fixed since V5.1 (checked and approved by MonyX).
+- Big clean-up of អញ / ហ្អែង in lines where the person should speak politely.
+- Wrong meanings fixed, mostly in social posts.
+- Launchers: Larp More Better is now recommended; Vodka Launcher 0.9.2 is still supported. The installer and updater work the same as in V5.1.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC, with Larp More Better 0.8.1 and Vodka Launcher.
+
 ## v5.1 — 2026-12-25: Larp More Better support + natural "sorry"
 
 - New: works with **Larp More Better** as well as Vodka Launcher. The installer finds which launcher you picked. On Larp More Better, Clean Launch must be OFF. Tested in the game on one PC only (Larp More Better 0.8.1, GTA VI Xbox build 1.0.2.1).
