@@ -1,8 +1,10 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.2.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.3
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.2.1: more natural "you".** **23,545 Khmer lines fixed** since V5.2: polite and neutral speakers no longer say **ឯង** for "you" (it is left out when the meaning is clear, or it becomes **អ្នក**). **ឯង** stays for kids, jokes and trash-talk, and insults and threats keep **អញ / ហ្អែង**. New wording for lines like "You crossed the line" and an angry "Excuse me?". Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> 🆕 **V5.3: more of the game in Khmer.** **965 more texts** that were still in English are now Khmer: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), plus spoken lines, songs, help and mission texts, vehicle and weapon descriptions, and shop and item names. **101 lines fixed** in the lighthouse arcade game. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.2.1: more natural "you".** **23,545 Khmer lines fixed** since V5.2: polite and neutral speakers no longer say **ឯង** for "you" (it is left out when the meaning is clear, or it becomes **អ្នក**). **ឯង** stays for kids, jokes and trash-talk, and insults and threats keep **អញ / ហ្អែង**. New wording for lines like "You crossed the line" and an angry "Excuse me?". Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V5.2: politer, more correct Khmer.** **14,840 Khmer lines fixed** since V5.1: a big clean-up of **អញ / ហ្អែង** in lines where the person should speak politely, plus wrong meanings fixed, mostly in social posts. **Larp More Better is now the recommended launcher**; Vodka Launcher (0.9.2) is still supported. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -133,6 +135,13 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.3: More of the game in Khmer
+
+- **965 more texts in Khmer** that were still in English: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), spoken lines, songs, help and mission texts, vehicle and weapon descriptions, and shop and item names.
+- **101 lines fixed** in the lighthouse arcade game.
+- Still in English on purpose: the settings menu, music names, some signs and short vehicle names.
+- The installer and updater work the same as in V5.2.1.
 
 ## ✨ What's new in V5.2.1: More natural "you"
 
@@ -301,7 +310,7 @@ Found a bad line? Open an **Issue** with a **screenshot** and what it should say
 
 ## 📊 What's translated
 
-- **About 98.6%** of the game text: menus, phone, messages, emails, items, mission objectives and story subtitles.
+- **About 98.8%** of the game text: menus, phone, messages, emails, items, mission objectives and story subtitles.
 - Khmer letters are drawn with the **Kantumruy Pro** font, added into the game's own fonts.
 
 ---
