@@ -1,8 +1,10 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.2
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.1: now works with Larp More Better too**, as well as Vodka Launcher. The installer finds which launcher you have. On Larp More Better, **Clean Launch must be OFF**. This is new: it was tested in the game on **one PC only** (Larp More Better 0.8.1, GTA VI Xbox build 1.0.2.1), so please tell us how it works for you. Also: **2,348 lines** where "sorry" was written as an English sound are now natural Khmer (**សុំទោស**, **សូមអភ័យទោស**, **សោកស្ដាយ**, **យ៉ាប់មែន**... by meaning). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> 🆕 **V5.2: politer, more correct Khmer.** **14,840 Khmer lines fixed** since V5.1: a big clean-up of **អញ / ហ្អែង** in lines where the person should speak politely, plus wrong meanings fixed, mostly in social posts. **Larp More Better is now the recommended launcher**; Vodka Launcher (0.9.2) is still supported. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.1: now works with Larp More Better too**, as well as Vodka Launcher. The installer finds which launcher you have. On Larp More Better, **Clean Launch must be OFF**. This is new: it was tested in the game on **one PC only** (Larp More Better 0.8.1, GTA VI Xbox build 1.0.2.1), so please tell us how it works for you. Also: **2,348 lines** where "sorry" was written as an English sound are now natural Khmer (**សុំទោស**, **សូមអភ័យទោស**, **សោកស្ដាយ**, **យ៉ាប់មែន**... by meaning). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > 🙏 **Larp More Better support is possible thanks to DarthPotato**, who made the loader fix, and **Ethan Aldrich (0x000NULL)**, who made vicerpf and the original mod loader.
 >
@@ -52,6 +54,7 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
    - Voices stay **English**.
    - In Khmer mode, the **Settings menu stays in English** on purpose (easier for most players). The phone settings are Khmer.
 2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with **Vodka Launcher** or **Larp More Better** (0.8.1, tested in the game on one PC). Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
+   - **Recommended: Larp More Better.** Vodka Launcher (last version 0.9.2) is still supported.
    - **Larp More Better:** turn **Clean Launch OFF**, or the Khmer is not loaded. The installer puts a fixed mod loader in Larp's `mods` folder (see the note in **No virus** below).
 3. **The download is small (about 30 MB), but you need about 25 GB free.**
    - Keep about **25 GB free** on the drive where your launcher's `mods` folder is, **before** you install or update.
@@ -128,6 +131,13 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.2: Politer, more correct Khmer
+
+- **14,840 Khmer lines fixed** since V5.1, each batch checked and approved by MonyX.
+- **Polite people stay polite:** a big clean-up of **អញ / ហ្អែង** in lines where the person should speak politely.
+- **Wrong meanings fixed**, mostly in social posts.
+- **Launchers:** **Larp More Better is now recommended**. Vodka Launcher (0.9.2) is still supported. The installer works the same way as in V5.1 (on Larp More Better, **Clean Launch must be OFF**).
 
 ## ✨ What's new in V5.1: Larp More Better + natural "sorry"
 
