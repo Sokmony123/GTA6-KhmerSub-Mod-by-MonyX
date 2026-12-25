@@ -1,8 +1,10 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.3
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.3.2
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.3: more of the game in Khmer.** **965 more texts** that were still in English are now Khmer: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), plus spoken lines, songs, help and mission texts, vehicle and weapon descriptions, and shop and item names. **101 lines fixed** in the lighthouse arcade game. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> 🆕 **V5.3.2: the right words for who is talking to whom.** **13,515 Khmer lines fixed** since V5.3: Jason and Lucia now call each other **បង / អូន** in talk, calls and texts (in the lines where we know they are talking to each other), and friends, Uncle Brian, Lori, Mia and other known pairs use the right words for each other. More Jason and Lucia lines fixed in prison visits, car races and arguments. Many short lines said by several people no longer say "I" or "you". Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.3: more of the game in Khmer.** **965 more texts** that were still in English are now Khmer: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), plus spoken lines, songs, help and mission texts, vehicle and weapon descriptions, and shop and item names. **101 lines fixed** in the lighthouse arcade game. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V5.2.1: more natural "you".** **23,545 Khmer lines fixed** since V5.2: polite and neutral speakers no longer say **ឯង** for "you" (it is left out when the meaning is clear, or it becomes **អ្នក**). **ឯង** stays for kids, jokes and trash-talk, and insults and threats keep **អញ / ហ្អែង**. New wording for lines like "You crossed the line" and an angry "Excuse me?". Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -135,6 +137,15 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.3.2: The right words for who is talking to whom
+
+- **13,515 Khmer lines fixed** since V5.3, words only.
+- Jason and Lucia now call each other **បង / អូន** in talk, calls and texts, in the lines where we know they are talking to each other.
+- More Jason and Lucia lines fixed in prison visits, car races and arguments.
+- Friends, Uncle Brian, Lori, Mia and other known pairs use the right words for who is speaking to whom.
+- Many short lines said by several people no longer say "I" or "you".
+- The installer and updater work the same as in V5.3.
 
 ## ✨ What's new in V5.3: More of the game in Khmer
 
