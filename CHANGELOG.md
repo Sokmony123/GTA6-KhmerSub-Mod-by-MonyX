@@ -1,5 +1,14 @@
 # Changelog
 
+## v5.3.2 — 2026-12-25: The right words for who is talking to whom
+
+- 13,515 Khmer lines fixed since V5.3, words only.
+- Jason and Lucia now call each other បង / អូន in talk, calls and texts, in the lines where we know they are talking to each other.
+- More Jason and Lucia lines fixed in prison visits, car races and arguments.
+- Friends, Uncle Brian, Lori, Mia and other known pairs use the right words for who is speaking to whom.
+- Many short lines said by several people no longer say "I" or "you".
+- The installer and updater work the same as in V5.3.
+
 ## v5.3 — 2026-12-25: More of the game in Khmer
 
 - 965 more texts in Khmer that were still in English: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), spoken lines, songs, help and mission texts, vehicle and weapon descriptions, shop and item names.
