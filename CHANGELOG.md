@@ -1,5 +1,9 @@
 # Changelog
 
+## v5.4.1 — 2026-12-26: Natural "wild" lines
+
+- The "wild" lines sound natural now (210 Khmer lines, words only). The installer and updater work the same as in V5.4.
+
 ## v5.4 — 2026-12-25: Safer words when we're not sure who is talking
 
 - 13,691 Khmer lines fixed since V5.3.2, words only.
