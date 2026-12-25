@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.3 — 2026-12-25: More of the game in Khmer
+
+- 965 more texts in Khmer that were still in English: the arcade games (lighthouse, zombie, sci-fi shooter, hunting), spoken lines, songs, help and mission texts, vehicle and weapon descriptions, shop and item names.
+- 101 lines fixed in the lighthouse arcade game.
+- Still in English on purpose: the settings menu, music names, some signs and short vehicle names.
+- The installer and updater work the same as in V5.2.1.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC: played with Larp More Better 0.8.1; on Vodka Launcher 0.9.2 the installer and updater were tested.
+
 ## v5.2.1 — 2026-12-25: More natural "you"
 
 - 23,545 Khmer lines fixed since V5.2.
