@@ -1,11 +1,11 @@
-﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V5.2.1 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
+﻿#  GTAVI KhmerSub by MonyX (Fan-Made) V5.3 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat")
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  launcher's "mods" folder (Vodka Launcher or Larp More Better), the same way any vicerpf mod is installed.
 #  -Mode detect: only finds the folders and the launcher, prints them and stops (changes nothing).
 param([ValidateSet("install", "uninstall", "buildonly", "detect")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup,
       [string]$GamePath = "", [string]$ModsPath = "", [ValidateSet("", "vodka", "lmb")][string]$Launcher = "")
 $ErrorActionPreference = "Stop"
-$Version  = "5.2.1"
+$Version  = "5.3"
 $Telegram = "https://t.me/MonyXMod"
 $Title    = "GTAVI KhmerSub by MonyX (Fan-Made) V$Version"
 $Files = $PSScriptRoot
