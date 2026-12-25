@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.2.1 — 2026-12-25: More natural "you"
+
+- 23,545 Khmer lines fixed since V5.2.
+- Polite and neutral speakers no longer say ឯង for "you": it is left out when the meaning is clear, or it becomes អ្នក. ឯង stays for kids, jokes and trash-talk; insults and threats keep អញ / ហ្អែង.
+- New wording for lines like "You crossed the line" and an angry "Excuse me?".
+- The installer and updater work the same as in V5.2.
+- Tested only with GTA VI Xbox build 1.0.2.1 on PC: played with Larp More Better 0.8.1; on Vodka Launcher 0.9.2 the installer and updater were tested.
+
 ## v5.2 — 2026-12-25: Politer, more correct Khmer
 
 - 14,840 Khmer lines fixed since V5.1 (checked and approved by MonyX).
