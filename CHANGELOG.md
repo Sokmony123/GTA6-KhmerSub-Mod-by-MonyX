@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.4 — 2026-12-25: Safer words when we're not sure who is talking
+
+- 13,691 Khmer lines fixed since V5.3.2, words only.
+- The blunt "yeah" (អើ) is softer when normal people talk.
+- More Jason and Lucia lines cleaned up. We still can't confirm every one of their lines, so some may still be wrong.
+- When we can't tell who is speaking or listening, "you" is left out or made polite, so nobody sounds rude by accident.
+- The installer and updater work the same as in V5.3.2.
+
 ## v5.3.2 — 2026-12-25: The right words for who is talking to whom
 
 - 13,515 Khmer lines fixed since V5.3, words only.
