@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.4.2 — 2026-12-27 — More natural Khmer dialogue
+
+- Revised 6,969 Khmer entries since V5.4.1, including Jason and Lucia’s use of បង / អូន and how characters address strangers.
+- Adjusted profanity and reactions to fit the scene, including surprise, panic, pain and frustration.
+- Updated the installer and uninstaller version labels. The existing updater still works the same way.
+
 ## v5.4.1 — 2026-12-26: Natural "wild" lines
 
 - The "wild" lines sound natural now (210 Khmer lines, words only). The installer and updater work the same as in V5.4.

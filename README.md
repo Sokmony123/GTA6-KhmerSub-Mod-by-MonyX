@@ -1,8 +1,15 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.4.1
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.4.2
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.4.1:** the "wild" lines sound natural now (210 lines). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
+> 🆕 **V5.4.2 — More natural Khmer dialogue**
+> We revised **6,969 Khmer entries** since V5.4.1. Jason and Lucia use **បង / អូន** more consistently, and reactions to pain, surprise and danger better match the scene.
+>
+> [Download V5.4.2](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.4.2/GTAVI-KhmerSub-by-MonyX-V5.4.2.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.4.2)
+>
+> **Already installed?** Close the game and launcher, then run **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.4.1:** the "wild" lines sound natural now (210 lines). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
 > **V5.4: safer words when we're not sure who is talking.** **13,691 Khmer lines fixed** since V5.3.2: the blunt "yeah" (**អើ**) is softer when normal people talk, more Jason and Lucia lines are cleaned up, and when we can't tell who is speaking or listening, "you" is left out or made polite so nobody sounds rude by accident. Some lines may still be wrong. Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -84,7 +91,7 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
 
 https://github.com/user-attachments/assets/f076e1e8-e2fb-4dd4-a07d-65ac5e7d1de8
 
-Full-quality video: download **How-to-install-KhmerSub-V5.1.mp4** from the [latest release](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/latest). It was recorded with V5.0 on Vodka Launcher, so the version number and one window look a little different, but the steps are the same.
+Full-quality video: download **How-to-install-KhmerSub.mp4** from the [latest release](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/latest). It was recorded with V5.0 on Vodka Launcher, so the version number and one window look a little different, but the steps are the same.
 
 1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
 2. Close the game and your launcher.
@@ -142,7 +149,13 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ---
 
-## ✨ What's new in V5.4: Safer words when we're not sure who is talking
+## ✨ What's new in V5.4.2
+
+- Jason and Lucia now sound more like a couple when they speak to each other. When the listener is unclear, more lines use natural Khmer without a pronoun.
+- Reactions to a close call, a painful hit or an impressive sight now sound different. Strong insults remain in hostile exchanges.
+- Police calls, street conversations and nightclub dialogue use more natural spoken Khmer.
+
+## V5.4: Safer words when we're not sure who is talking
 
 - **13,691 Khmer lines fixed** since V5.3.2, words only.
 - The blunt "yeah" (**អើ**) is softer when normal people talk.
