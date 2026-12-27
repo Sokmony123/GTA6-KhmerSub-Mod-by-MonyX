@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.4.3 — More natural Khmer dialogue
+
+- Updated 1,230 Khmer entries since V5.4.2.
+- Refined how couples, friends and strangers address each other, including Jason and Lucia. When the listener is unclear, more lines leave out the pronoun.
+- Improved slang, jokes, flirting and nightclub dialogue. Installation and updates work the same way as before.
+
 ## v5.4.2 — 2026-12-27 — More natural Khmer dialogue
 
 - Revised 6,969 Khmer entries since V5.4.1, including Jason and Lucia’s use of បង / អូន and how characters address strangers.
