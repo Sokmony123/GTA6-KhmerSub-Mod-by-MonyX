@@ -1,5 +1,9 @@
 # Changelog
 
+## v5.4.4 - Dialogue corrections
+
+- Revised 620 Khmer lines, including character dialogue, forms of address, jokes and slang.
+
 ## v5.4.3 — More natural Khmer dialogue
 
 - Updated 1,230 Khmer entries since V5.4.2.

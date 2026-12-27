@@ -1,5 +1,5 @@
 @echo off
-title GTAVI KhmerSub by MonyX (Fan-Made) V5.4.3 - Install
+title GTAVI KhmerSub by MonyX (Fan-Made) V5.4.4 - Install
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0files\installer.ps1" -Mode install
 echo.
 pause

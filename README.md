@@ -1,11 +1,11 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.4.3
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.4.4
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.4.3 — More natural Khmer dialogue**
-> We revised **1,230 Khmer entries** since V5.4.2, including how characters address each other, joke and flirt.
+> 🆕 **V5.4.4 — More natural Khmer dialogue**
+> We revised **620 Khmer entries** since V5.4.3, including how characters address each other, joke and flirt.
 >
-> [Download V5.4.3](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.4.3/GTAVI-KhmerSub-by-MonyX-V5.4.3.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.4.3)
+> [Download V5.4.4](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.4.4/GTAVI-KhmerSub-by-MonyX-V5.4.4.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.4.4)
 >
 > **Already installed?** Close the game and launcher, then run **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -149,9 +149,9 @@ Some antivirus programs flag **any** small tool that edits game files (a "false 
 
 ---
 
-## ✨ What's new in V5.4.3
+## ✨ What's new in V5.4.4
 
-- Updated 1,230 Khmer entries since V5.4.2.
+- Updated 620 Khmer entries since V5.4.3.
 - Refined how couples, friends and strangers address each other, including Jason and Lucia. When the listener is unclear, more lines leave out the pronoun.
 - Improved slang, jokes, flirting and nightclub dialogue. Installation and updates work the same way as before.
 
