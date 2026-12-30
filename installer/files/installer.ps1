@@ -1,7 +1,8 @@
-#  GTAVI KhmerSub by MonyX (Fan-Made) V5.5 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat",
+#  GTAVI KhmerSub by MonyX (Fan-Made) V5.5.1 - installer / uninstaller (started by "Install Khmer.bat" / "Uninstall Khmer.bat",
 #  by "KhmerSub Update.bat" through update.ps1, or by "KhmerSub Uninstall.bat" in the mods folder)
+#  V5.5.1: plain English MessageBox popups again (as in V5.4.4), the supported launchers listed in the first popup.
 #  New in V5.5: permanent uninstall button, one-install-at-a-time lock, interrupted-install detection and repair,
-#  a check of the finished archives before "Installed!", Khmer + English popups (files\ui_text.json), clearer errors.
+#  a check of the finished archives before "Installed!", clearer errors.
 #  Uses only Windows PowerShell + the bundled vicerpf. Never changes the game folder; writes only into the
 #  launcher's "mods" folder (Vodka Launcher, Vodka Continued, Larp More Better, Amer or Suspect), the same way any vicerpf mod is installed.
 #  Vodka Continued uses the same layer and the official loader as Vodka; its mods folder is taken from its own settings when set.
@@ -11,7 +12,7 @@
 param([ValidateSet("install", "uninstall", "buildonly", "detect")][string]$Mode = "install", [string]$OutDir = "", [switch]$NoPopup,
       [string]$GamePath = "", [string]$ModsPath = "", [ValidateSet("", "vodka", "lmb", "vc", "amer", "suspect")][string]$Launcher = "")
 $ErrorActionPreference = "Stop"
-$Version  = "5.5"
+$Version  = "5.5.1"
 $Telegram = "https://t.me/MonyXMod"
 $Title    = "GTAVI KhmerSub by MonyX (Fan-Made) V$Version"
 $Files = $PSScriptRoot
@@ -40,87 +41,22 @@ function OnTop {   # an invisible always-on-top owner, so popups never open hidd
     $f.TopMost = $true; $f.ShowInTaskbar = $false; $f.StartPosition = "CenterScreen"; $f.Opacity = 0; $f.Size = New-Object System.Drawing.Size(1, 1)
     $f.Show(); $f.Activate(); return $f
 }
-# Our own popup window: the Windows MessageBox can't make its font bigger, and Khmer in it is too small to read.
-# Khmer (Khmer UI, else Leelawadee UI; 10 pt, chosen by MonyX) on top, English 9 pt below; scrolls when it is taller than the screen,
-# the buttons always stay visible. If this window can't open for any reason, the normal MessageBox is used.
-$script:KmPt = 10; $script:EnPt = 9   # 9 pt Segoe UI = the normal Windows popup text
-try { [System.Windows.Forms.Application]::EnableVisualStyles() } catch { }   # normal Windows 10/11 buttons, not the old grey ones
-function Show-Box($msg, $buttons, $icon) {
-    try { [void][Win32Dpi]::SetProcessDPIAware() } catch { try { Add-Type 'using System.Runtime.InteropServices; public class Win32Dpi { [DllImport("user32.dll")] public static extern bool SetProcessDPIAware(); }'; [void][Win32Dpi]::SetProcessDPIAware() } catch { } }
-    $sep = "`n`n-----`n`n"; $i = $msg.IndexOf($sep)
-    $km = if ($i -ge 0) { $msg.Substring(0, $i) } else { "" }; $en = if ($i -ge 0) { $msg.Substring($i + $sep.Length) } else { $msg }
-    $f = New-Object System.Windows.Forms.Form
-    $g = $f.CreateGraphics(); $s = $g.DpiX / 96.0; $g.Dispose()
-    $f.Text = $Title; $f.TopMost = $true; $f.StartPosition = "CenterScreen"; $f.FormBorderStyle = "FixedDialog"
-    $f.MaximizeBox = $false; $f.MinimizeBox = $false; $f.ShowIcon = $false; $f.BackColor = [System.Drawing.SystemColors]::Window; $f.AutoScaleMode = "None"
-    $W = [int](480 * $s); $pad = [int](14 * $s)
-    $kf = New-Object System.Drawing.Font("Khmer UI", [single]$script:KmPt)
-    if ($kf.Name -ne "Khmer UI") { $kf.Dispose(); $kf = New-Object System.Drawing.Font("Leelawadee UI", [single]$script:KmPt) }
-    $ef = New-Object System.Drawing.Font("Segoe UI", [single]$script:EnPt)
-    $body = New-Object System.Windows.Forms.Panel; $body.Dock = "Fill"; $body.AutoScroll = $true
-    $ico = switch ($icon) { "Error" { [System.Drawing.SystemIcons]::Error } "Warning" { [System.Drawing.SystemIcons]::Warning } "Question" { [System.Drawing.SystemIcons]::Question } default { [System.Drawing.SystemIcons]::Information } }
-    $pb = New-Object System.Windows.Forms.PictureBox; $pb.Image = $ico.ToBitmap(); $pb.SizeMode = "StretchImage"
-    $isz = [int](32 * $s); $pb.SetBounds($pad, $pad, $isz, $isz); $body.Controls.Add($pb)
-    $x = $pad * 2 + $isz; $tw = $W - $x - $pad - [int](20 * $s); $y = $pad
-    foreach ($part in @(@($km, $kf, [System.Drawing.Color]::Black), @($en, $ef, [System.Drawing.Color]::FromArgb(60, 60, 60)))) {
-        if (-not $part[0]) { continue }
-        $l = New-Object System.Windows.Forms.Label; $l.Text = $part[0]; $l.Font = $part[1]; $l.ForeColor = $part[2]
-        $l.UseMnemonic = $false; $l.AutoSize = $true; $l.MaximumSize = New-Object System.Drawing.Size($tw, 0); $l.Location = New-Object System.Drawing.Point($x, $y)
-        $body.Controls.Add($l); $y += $l.PreferredSize.Height + $pad
-        if ($part[1] -eq $kf -and $en) {   # a thin line between the Khmer and the English
-            $ln = New-Object System.Windows.Forms.Label; $ln.BorderStyle = "Fixed3D"; $ln.AutoSize = $false; $ln.SetBounds($x, $y - [int]($pad / 2), $tw, 2); $body.Controls.Add($ln)
-        }
-    }
-    $bar = New-Object System.Windows.Forms.FlowLayoutPanel; $bar.Dock = "Bottom"; $bar.FlowDirection = "RightToLeft"; $bar.Height = [int](46 * $s)
-    $bar.BackColor = [System.Drawing.SystemColors]::Control; $bar.Padding = New-Object System.Windows.Forms.Padding([int](8 * $s))
-    $names = [string[]]$(if ($buttons -eq "YesNo") { "No", "Yes" } else { "OK" })   # right to left: Yes ends up left of No
-    foreach ($b in $names) {
-        $bt = New-Object System.Windows.Forms.Button; $bt.Text = $b; $bt.DialogResult = [System.Windows.Forms.DialogResult]$b; $bt.Font = $ef
-        $bt.Size = New-Object System.Drawing.Size([int](88 * $s), [int](28 * $s)); $bt.UseVisualStyleBackColor = $true; $bar.Controls.Add($bt)
-        if ($b -eq "OK" -or $b -eq "Yes") { $f.AcceptButton = $bt }; if ($b -eq "No" -or ($b -eq "OK" -and $buttons -ne "OKStart")) { $f.CancelButton = $bt }
-    }
-    if ($buttons -eq "OKStart") {   # "Ready to install": only OK starts; X or Esc = cancel
-        $f.KeyPreview = $true; $f.Add_KeyDown({ if ($_.KeyCode -eq "Escape") { $f.DialogResult = "Cancel" } })
-    }
-    $f.Controls.Add($body); $f.Controls.Add($bar)
-    $maxH = [int]([System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea.Height * 0.9) - [int](40 * $s)
-    $f.ClientSize = New-Object System.Drawing.Size($W, [math]::Min($y + $bar.Height, $maxH))
-    $f.Add_Shown({ $f.Activate() })
-    try { $r = $f.ShowDialog() } finally { $f.Dispose(); $kf.Dispose(); $ef.Dispose() }
-    if ($buttons -eq "YesNo") { return ($r -eq "Yes") }; if ($buttons -eq "OKStart") { return ($r -eq "OK") }; return $true
-}
-function Ready($msg) {   # the last popup before the install starts: $false when the player closed it with X or Esc
+# Popups: the plain Windows MessageBox, English only, the same size and look as V5.4.4 (MonyX's choice for V5.5.1).
+function Ready($msg) {   # the last popup before the install starts: OK starts, Cancel / X = stop (nothing changed)
     if ($NoPopup) { return $true }
-    try { return [bool](Show-Box $msg "OKStart" "Information") } catch { }
     $o = OnTop; try { return ([System.Windows.Forms.MessageBox]::Show($o, $msg, $Title, "OKCancel", "Information") -eq "OK") } finally { $o.Dispose() }
 }
 function Popup($msg, $icon = "Information") {
     if ($NoPopup) { return }
-    try { [void](Show-Box $msg "OK" $icon); return } catch { }
     $o = OnTop; try { [void][System.Windows.Forms.MessageBox]::Show($o, $msg, $Title, "OK", $icon) } finally { $o.Dispose() }
 }
 function Ask($msg) {   # Yes / No question; with -NoPopup the answer is always Yes
     if ($NoPopup) { return $true }
-    try { return [bool](Show-Box $msg "YesNo" "Question") } catch { }
     $o = OnTop; try { return ([System.Windows.Forms.MessageBox]::Show($o, $msg, $Title, "YesNo", "Question") -eq "Yes") } finally { $o.Dispose() }
 }
-# Khmer + English popup text: files\ui_text.json (UTF-8) holds { key: { "en": ..., "km": ... } }. The console stays
-# English (the Windows console can't shape Khmer); popups show the Khmer first, then the English.
-$UiText = @{}
-try { $j = [IO.File]::ReadAllText((Join-Path $Files "ui_text.json"), [Text.Encoding]::UTF8) | ConvertFrom-Json; foreach ($q in $j.PSObject.Properties) { $UiText[$q.Name] = $q.Value } } catch { }
-function KM($key, $x = "", $y = "") {   # the Khmer for one key, {X}/{Y} filled in ("" when there is none)
-    $km = ""; if ($UiText.ContainsKey($key) -and $UiText[$key].km) { $km = [string]$UiText[$key].km }
-    return $km.Replace("{X}", [string]$x).Replace("{Y}", [string]$y)
-}
-function T($key, $en, $x = "", $y = "") {   # English text (from the script) + its Khmer (from ui_text.json) when there is one
-    $km = KM $key $x $y
-    if ($km) { return "$km`n`n-----`n`n$en" }; return $en
-}
-function T-Many($parts) {   # several keys in one popup: all the Khmer first, then all the English
-    $k = @(); $e = @()
-    foreach ($p in $parts) { if (-not $p) { continue }; $m = KM $p[0] $p[2]; if ($m) { $k += $m }; $e += $p[1] }
-    if ($k.Count) { return ($k -join "`n`n") + "`n`n-----`n`n" + ($e -join "`n`n") }; return ($e -join "`n`n")
-}
+# English-only text helpers (V5.5 also had Khmer; the keys stay so the messages below are unchanged)
+function T($key, $en, $x = "", $y = "") { return $en }
+function T-Many($parts) { return (@($parts | Where-Object { $_ } | ForEach-Object { $_[1] }) -join "`n`n") }
 $script:Stage = "prepare"   # prepare = nothing changed yet | commit = writing the game archives | done
 function Fail($msg, $key = "") { Write-Host ""; Say "ERROR: $msg" Red; Popup $(if ($key) { T $key $msg } else { $msg }) "Error"; exit 1 }
 function Pick($desc) {
@@ -321,7 +257,7 @@ if ($ModsPath) {
     }
 }
 if (-not $game) {
-    Popup (T "step1" "Step 1 of 2: choose the folder where GTA VI is installed.`n`nAny folder that contains the game is fine, for example:`nC:\Games\Grand Theft Auto VI`n`nThe installer finds the game inside it by itself.")
+    Popup (T "step1" "Supported launchers (Windows):`n  - Larp More Better (recommended, turn Clean Launch OFF)`n  - Vodka Launcher 0.9.2`n  - Vodka Continued`n  - Amer (start the game with PLAY + MODS)`n  - Suspect (Classic engine)`nDarner is not supported.`n`nStep 1 of 2: choose the folder where GTA VI is installed.`n`nAny folder that contains the game is fine, for example:`nC:\Games\Grand Theft Auto VI`n`nThe installer finds the game inside it by itself.")
     for ($try = 1; $try -le 3 -and -not $game; $try++) {
         $p = Pick "Step 1 of 2: choose your GTA VI folder (for example C:\Games\Grand Theft Auto VI)"
         if (-not $p) { Fail "Cancelled. Nothing was changed." "cancelled" }
@@ -584,7 +520,7 @@ try {
 try {
     $tool = Join-Path $Upd "tool\files"; New-Item -ItemType Directory -Force (Join-Path $tool "vicerpf") | Out-Null
     Copy-Item (Join-Path $Files "installer.ps1") $tool -Force
-    if (Test-Path (Join-Path $Files "ui_text.json")) { Copy-Item (Join-Path $Files "ui_text.json") $tool -Force }
+    
     Copy-Item (Join-Path $Files "vicerpf\vicerpf.exe"), (Join-Path $Files "vicerpf\LICENSE"), (Join-Path $Files "vicerpf\THIRD_PARTY_NOTICES.md") (Join-Path $tool "vicerpf") -Force
     # one line after "@echo off": the uninstall deletes this .bat, and cmd has already read the whole line
     $unText = "@echo off`r`ntitle GTAVI KhmerSub by MonyX - Uninstall & powershell -NoProfile -ExecutionPolicy Bypass -File `"%~dp0KhmerSub-by-MonyX\tool\files\installer.ps1`" -Mode uninstall -ModsPath `"%~dp0.`" & echo. & pause & exit /b`r`n"
