@@ -1,4 +1,4 @@
-﻿GTAVI KhmerSub by MonyX (Fan-Made) V5.5 - HOW TO INSTALL
+﻿GTAVI KhmerSub by MonyX (Fan-Made) V5.5.1 - HOW TO INSTALL
 =========================================================
 
 Tested only with: GTA VI Xbox build 1.0.2.1 on PC with Larp More Better 0.8.1
@@ -53,7 +53,6 @@ UPDATE LATER
 UNINSTALL
 - Close the game and your launcher, then double-click "Uninstall Khmer.bat".
 - To remove the Khmer later, double-click 'KhmerSub Uninstall.bat' in your launcher's mods folder. It works even after you delete the ZIP. 'Uninstall Khmer.bat' in the installer folder works too.
-  បើចង់ដកភាសាខ្មែរចេញនៅពេលក្រោយ សូមចុចពីរដងលើ 'KhmerSub Uninstall.bat' នៅក្នុង folder mods របស់ launcher។ អ្នកនៅតែអាចប្រើវាបាន ទោះបីជាអ្នកបានលុប ZIP ហើយក៏ដោយ។ អ្នកក៏អាចប្រើ 'Uninstall Khmer.bat' នៅក្នុង folder កម្មវិធីដំឡើងបានដែរ។
 
 PROBLEMS?
 - "Windows protected your PC": click More info -> Run anyway.

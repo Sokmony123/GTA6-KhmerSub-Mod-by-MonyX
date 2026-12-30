@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.5.1 - Works with car and bike mods (newer mod tool)
+
+- Installer and uninstaller popups are plain Windows popups again, English only (like V5.4.4).
+- The first popup lists the supported launchers; Darner is not supported.
+- Mod tool updated to vicerpf 0.17.1 (was 0.7.0): it can rebuild car and bike add-on mods made with newer vicerpf. Tested in the game with the Multivia bike on Larp More Better; on the Vodka setup only the install and uninstall were tested.
+- The Khmer translation is unchanged from V5.5.
+
 ## v5.5 - More natural Khmer + 3 more launchers
 
 - Changed or improved 28,585 Khmer lines after a targeted contextual review covering meaning, natural Khmer, relationship pronouns, slang and translation errors.

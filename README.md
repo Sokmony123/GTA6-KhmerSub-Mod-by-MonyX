@@ -1,7 +1,14 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.5
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.5.1
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
+> 🔧 **V5.5 Fix (5.5.1): newest mod tool**
+> The mod tool is now **vicerpf 0.17.1**, so KhmerSub installs next to **car and bike mods** made with a newer vicerpf (tested in the game with the **Multivia** bike on Larp More Better; on the Vodka setup only the install and uninstall were tested). Installer popups are plain English again and list the supported launchers. **The Khmer translation is the same as V5.5.**
+>
+> [Download V5.5 Fix](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.5.1/GTAVI-KhmerSub-by-MonyX-V5.5.1.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.5.1)
+>
+> **Already on V5.5?** Close the game and launcher, then run **KhmerSub Update.bat** in your `mods` folder.
+>
 > 🆕 **V5.5 — More natural Khmer + 3 more launchers**
 > **28,585 Khmer lines changed or improved** since V5.4.4, after a targeted contextual review covering meaning, natural Khmer, relationship pronouns, slang and translation errors.
 > The installer now also works with **Vodka Continued**, **Amer** and **Suspect (Classic engine)**.
@@ -55,7 +62,7 @@
 >
 > **V4.2:** story dialogue fixes: story lines with a wrong meaning or unnatural Khmer were corrected. A small update; a bigger dialogue update is coming in V4.3. See **What's new** below.
 >
-> ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with your launcher's `mods` folder (also for updates). Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**, **Larp More Better 0.8.1**, **Vodka Continued 1.1.3**, **Amer 6.1.4** and **Suspect 3.2.0 (Classic engine)**, each on one PC.
+> ⚠️ **The download is only about 35 MB, but you need about 25 GB free space** on the drive with your launcher's `mods` folder (also for updates). Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**, **Larp More Better 0.8.1**, **Vodka Continued 1.1.3**, **Amer 6.1.4** and **Suspect 3.2.0 (Classic engine)**, each on one PC.
 
 An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players can understand and enjoy the game. The game doesn't come with Khmer, so we made it ourselves. ❤️
 
@@ -80,8 +87,8 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
    - **Amer** (6.1.4): start Amer once and open **PLAY → MODS** (say Yes to its helpers) so its `mods` folder exists. It uses the same fixed mod loader as Larp More Better. Start the game with **PLAY + MODS** (plain **PLAY** starts it without mods).
    - **Suspect** (3.2.0), **Classic engine only**: start Suspect once and let it finish preparing. Its mods are in `AppData\Local\Suspect\mods`; the installer finds it by itself. Same fixed mod loader as Larp More Better. The **Native** engine is not tested.
    - **Darner is not supported** (the Khmer can't load there).
-   - Linux (PengVin) is planned for the next update. V5.5 is for Windows only.
-3. **The download is small (about 30 MB), but you need about 25 GB free.**
+   - Linux (PengVin) is planned for a later update. This version is for Windows only.
+3. **The download is small (about 35 MB), but you need about 25 GB free.**
    - Keep about **25 GB free** on the drive where your launcher's `mods` folder is, **before** you install or update.
    - **Why:** the installer is small, but the game's mod system has to **rebuild a few big game archive files (about 20 GB)** inside that `mods` folder to add the Khmer. On an update, the new files are written first and the old ones are deleted after, so you need the space for a short time then too.
    - Not enough space? The installer stops and changes nothing.
@@ -118,8 +125,6 @@ Close the game and your launcher, then double-click **`Uninstall Khmer.bat`** (i
 
 To remove the Khmer later, double-click **`KhmerSub Uninstall.bat`** in your launcher's `mods` folder. It works even after you delete the ZIP. `Uninstall Khmer.bat` in the installer folder works too.
 
-បើចង់ដកភាសាខ្មែរចេញនៅពេលក្រោយ សូមចុចពីរដងលើ 'KhmerSub Uninstall.bat' នៅក្នុង folder mods របស់ launcher។ អ្នកនៅតែអាចប្រើវាបាន ទោះបីជាអ្នកបានលុប ZIP ហើយក៏ដោយ។ អ្នកក៏អាចប្រើ 'Uninstall Khmer.bat' នៅក្នុង folder កម្មវិធីដំឡើងបានដែរ។
-
 ## 🔄 Update from an older version
 
 **Easiest (V4.2.1 and newer, any supported launcher):** close the game and your launcher, then double-click **`KhmerSub Update.bat`** in your launcher's `mods` folder. It checks GitHub for a newer version. If there is one, it asks you, downloads it, and installs it with the same folders. If not, it says you have the newest version. You need about 25 GB free for a short time.
@@ -142,10 +147,11 @@ We have nothing to hide. **Scan it as much as you want:**
   - `files\update.ps1`: the update checker (copied to `mods\KhmerSub-by-MonyX\` and started by `KhmerSub Update.bat`)
 - The installer **never** touches your game folder, never downloads anything, never sends anything anywhere, and needs **no admin rights**. It only looks inside the 2 folders **you choose** (never anywhere else on your PC), and only writes into the launcher's `mods` folder, the same way any mod does. At the end it opens our Telegram link in your browser.
 - `KhmerSub Update.bat` connects **only** to this project's GitHub releases, and downloads only after you click **Yes**.
-- `files\vicerpf\vicerpf.exe` is the official, open-source **vicerpf 0.7.0** (MIT license), unchanged. Compare its SHA-256 with the official release list (`SHA256SUMS`) at <https://github.com/0x000NULL/vicerpf/releases>:
+- `files\vicerpf\vicerpf.exe` is the official, open-source **vicerpf 0.17.1** (MIT license), unchanged, taken from `vicerpf-v0.17.1-windows-x64.zip` at <https://github.com/0x000NULL/vicerpf/releases>. `files\vicerpf\vicerpf_mods.dll` is the official mod loader, unchanged (the same file as in V5.5):
 
   ```
-  59461FA98C17FC881ABF60A7483F1DE0BD2C40FA8BFEB1D6AADBCC93BD2A842A  vicerpf.exe
+  2C95FE2FC3A2A48C523B2387ED6DAFE8BD64BA95691D34C8730799ADFA215C36  vicerpf.exe
+  67FAF3A5EA3EE137E1B13CA855462F093C280342DDAD2EF41960EF14091AF6AA  vicerpf-v0.17.1-windows-x64.zip
   2726FCC232BED54659B34A2B39702D8CA5A6CBFEB3DDFAEE63C2ECF7B0229473  vicerpf_mods.dll
   ```
 
@@ -158,6 +164,14 @@ We have nothing to hide. **Scan it as much as you want:**
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.5.1
+
+- **Plain English installer popups again:** the installer and uninstaller use the normal Windows popups, English only, like V5.4.4.
+- **Supported launchers in the first popup:** Larp More Better, Vodka Launcher 0.9.2, Vodka Continued, Amer and Suspect (Classic engine). Darner is not supported.
+- **Newer mod tool: vicerpf 0.17.1** (was 0.7.0). Some players could not install V5.5 because a car or bike mod in their `mods` folder was made with a newer vicerpf. We tested KhmerSub together with the **Multivia** add-on bike in the game on Larp More Better, and both work. On the Vodka setup only the install and uninstall were tested. Other car mods were not tested.
+- After 5.5.1, don't use an older KhmerSub (V5.5 or before) in a `mods` folder that has add-on car mods: the old tool can't handle them.
+- The Khmer translation is the same as V5.5.
 
 ## ✨ What's new in V5.5
 
@@ -405,7 +419,7 @@ files\patches\           our font letters + start-up table changes (applied to Y
 files\mod_plan.txt       list of the mod's files
 files\vicerpf-mod.json   mod information for vicerpf
 files\update.ps1         the update checker (plain text)
-files\vicerpf\           vicerpf 0.7.0 (MIT) + its licenses (official mod loader, for Vodka Launcher / Vodka Continued)
+files\vicerpf\           vicerpf 0.17.1 (MIT) + its licenses (official mod loader, for Vodka Launcher / Vodka Continued)
 files\vicerpf_lmb\       fixed mod loader for Larp More Better / Amer / Suspect (MIT, unofficial) + its LICENSE and THIRD_PARTY_NOTICES.md
 files\licenses\          Kantumruy Pro font license
 ```
