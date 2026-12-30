@@ -1,5 +1,14 @@
 # Changelog
 
+## v5.5 - More natural Khmer + 3 more launchers
+
+- Changed or improved 28,585 Khmer lines after a targeted contextual review covering meaning, natural Khmer, relationship pronouns, slang and translation errors.
+- 8 scene texts now show the right meaning.
+- The installer and updater now recognise Vodka Continued, Amer and Suspect (Classic engine). Darner is not supported.
+- Installer popups in Khmer (then English), in a slightly bigger Khmer font.
+- New 'KhmerSub Uninstall.bat' in the launcher's mods folder; it works without the ZIP.
+- Only one install at a time; a stopped install or uninstall is detected on the next run and repaired when it is safe; the finished archives are checked before "Installed!".
+
 ## v5.4.4 - Dialogue corrections
 
 - Revised 620 Khmer lines, including character dialogue, forms of address, jokes and slang.
