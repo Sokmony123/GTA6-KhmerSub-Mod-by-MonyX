@@ -1,13 +1,16 @@
-# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.4.4
+# 🇰🇭 GTAVI KhmerSub by MonyX (Fan-Made), V5.5
 
 **ការបកប្រែ GTA VI ជាភាសាខ្មែរ, ធ្វើដោយអ្នកគាំទ្រ (Fan-made)**
 
-> 🆕 **V5.4.4 — More natural Khmer dialogue**
-> We revised **620 Khmer entries** since V5.4.3, including how characters address each other, joke and flirt.
+> 🆕 **V5.5 — More natural Khmer + 3 more launchers**
+> **28,585 Khmer lines changed or improved** since V5.4.4, after a targeted contextual review covering meaning, natural Khmer, relationship pronouns, slang and translation errors.
+> The installer now also works with **Vodka Continued**, **Amer** and **Suspect (Classic engine)**.
 >
-> [Download V5.4.4](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.4.4/GTAVI-KhmerSub-by-MonyX-V5.4.4.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.4.4)
+> [Download V5.5](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/download/v5.5/GTAVI-KhmerSub-by-MonyX-V5.5.zip) · [Release notes](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.5)
 >
 > **Already installed?** Close the game and launcher, then run **KhmerSub Update.bat** in your `mods` folder.
+>
+> **V5.4.4:** 620 Khmer entries revised, including how characters address each other, joke and flirt.
 >
 > **V5.4.1:** the "wild" lines sound natural now (210 lines). Already on V4.2.1 or newer? Just double-click **KhmerSub Update.bat** in your `mods` folder.
 >
@@ -52,11 +55,11 @@
 >
 > **V4.2:** story dialogue fixes: story lines with a wrong meaning or unnatural Khmer were corrected. A small update; a bigger dialogue update is coming in V4.3. See **What's new** below.
 >
-> ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with your launcher's `mods` folder (also for updates). Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**, and with **Larp More Better 0.8.1** on one PC.
+> ⚠️ **The download is only about 30 MB, but you need about 25 GB free space** on the drive with your launcher's `mods` folder (also for updates). Tested only with **GTA VI Xbox build 1.0.2.1** on PC with **Vodka Launcher**, **Larp More Better 0.8.1**, **Vodka Continued 1.1.3**, **Amer 6.1.4** and **Suspect 3.2.0 (Classic engine)**, each on one PC.
 
 An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players can understand and enjoy the game. The game doesn't come with Khmer, so we made it ourselves. ❤️
 
-**Why I made it:** I made this for my brother, who has trouble understanding English, so he could follow the missions and enjoy the game. Then I wanted every Khmer player to have it too. Inspired by **Noobie GMK**, whose GTA VI work motivated me. Thank you! 🙏
+**Why I made it:** I made this for my brother, who has trouble understanding English, so he could follow the missions and enjoy the game. Then I wanted every Khmer player to have it too. 🙏
 
 > **Not made by or connected to Rockstar Games or Take-Two Interactive.** GTA VI and all its content belong to them. This package contains **no game files and no game text**. It only contains our Khmer translation and the installer. You need your **own copy** of the game.
 
@@ -70,15 +73,20 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
    - Khmer takes the place of the **Italian** language slot, so **Italian text is not available** while this is installed. Uninstall to get Italian back.
    - Voices stay **English**.
    - In Khmer mode, the **Settings menu stays in English** on purpose (easier for most players). The phone settings are Khmer.
-2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with **Vodka Launcher** or **Larp More Better** (0.8.1, tested in the game on one PC). Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
-   - **Recommended: Larp More Better.** Vodka Launcher (last version 0.9.2) is still supported.
-   - **Larp More Better:** turn **Clean Launch OFF**, or the Khmer is not loaded. The installer puts a fixed mod loader in Larp's `mods` folder (see the note in **No virus** below).
+2. **Only for this setup (the only one we tested):** GTA VI for **Xbox Series, build 1.0.2.1**, played on PC with one of these launchers (each tested in the game on one PC). Other versions or launchers are **not** supported. If your game is a different build, the installer stops and changes nothing.
+   - **Larp More Better** (0.8.1, recommended): turn **Clean Launch OFF**, or the Khmer is not loaded. The installer puts a fixed mod loader in Larp's `mods` folder (see the note in **No virus** below).
+   - **Vodka Launcher** (last version 0.9.2): still supported.
+   - **Vodka Continued** (1.1.3, a fork that continues Vodka Launcher): if its settings load mods from another folder, the installer shows that folder and asks you. If it is Vodka Launcher's `mods` folder, one install serves both launchers, and uninstall removes the Khmer from both.
+   - **Amer** (6.1.4): start Amer once and open **PLAY → MODS** (say Yes to its helpers) so its `mods` folder exists. It uses the same fixed mod loader as Larp More Better. Start the game with **PLAY + MODS** (plain **PLAY** starts it without mods).
+   - **Suspect** (3.2.0), **Classic engine only**: start Suspect once and let it finish preparing. Its mods are in `AppData\Local\Suspect\mods`; the installer finds it by itself. Same fixed mod loader as Larp More Better. The **Native** engine is not tested.
+   - **Darner is not supported** (the Khmer can't load there).
+   - Linux (PengVin) is planned for the next update. V5.5 is for Windows only.
 3. **The download is small (about 30 MB), but you need about 25 GB free.**
    - Keep about **25 GB free** on the drive where your launcher's `mods` folder is, **before** you install or update.
    - **Why:** the installer is small, but the game's mod system has to **rebuild a few big game archive files (about 20 GB)** inside that `mods` folder to add the Khmer. On an update, the new files are written first and the old ones are deleted after, so you need the space for a short time then too.
    - Not enough space? The installer stops and changes nothing.
    - Your game folder itself is **never** changed. Uninstalling removes the rebuilt files and gives the space back.
-4. **Close the game and your launcher** (Vodka Launcher or Larp More Better) before installing, updating or uninstalling.
+4. **Close the game and your launcher** (Vodka Launcher, Vodka Continued, Larp More Better, Amer or Suspect) before installing, updating or uninstalling.
 5. **Don't unzip into the launcher's `mods` folder.** Unzip anywhere else (for example your Desktop). The installer puts the mod in the right place.
 6. If you used our old **KhmerSubs** box mod (V1), **remove it** first. It draws over this translation and turns the Khmer into strange Latin letters.
 7. **Nothing else to download:** no Python, no extra programs. It uses only what Windows 10/11 already has, plus the bundled vicerpf.
@@ -91,30 +99,32 @@ An unofficial, **fan-made Khmer translation** of GTA VI, made so Khmer players c
 
 https://github.com/user-attachments/assets/f076e1e8-e2fb-4dd4-a07d-65ac5e7d1de8
 
-Full-quality video: download **How-to-install-KhmerSub.mp4** from the [latest release](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/latest). It was recorded with V5.0 on Vodka Launcher, so the version number and one window look a little different, but the steps are the same.
-
 1. Download the ZIP from **Releases** and **unzip** it anywhere (for example on your Desktop).
 2. Close the game and your launcher.
 3. Double-click **`Install Khmer.bat`**.
 4. **Finding the folders (easy):**
    - It asks you to choose 2 folders. **Choose the main folders; you don't need to find the inner ones:**
      - **Step 1 of 2:** the folder where GTA VI is installed, for example `C:\Games\Grand Theft Auto VI`. It finds the `game` folder inside by itself.
-     - **Step 2 of 2:** your launcher folder, for example `C:\Games\Vodka Launcher` or `C:\Games\Larp More Better`. It finds the `mods` folder inside by itself and tells you which launcher it found.
-   - Have both launchers in one folder (like `C:\Games`)? It lists them and asks you to choose the launcher folder itself.
+     - **Step 2 of 2:** your launcher folder, for example `C:\Games\Larp More Better`, `C:\Games\Vodka Continued`, `C:\Games\Amer` or `C:\Games\Suspect`. It finds the `mods` folder by itself and tells you which launcher it found.
+   - Have several launchers in one folder (like `C:\Games`)? It lists them and asks you to choose the launcher folder itself.
    - Wrong folder? It tells you and lets you choose again. **Cancel** = nothing changes.
 5. It checks the game version and your free space, reads **your own game's** text, puts the Khmer in, and installs it. A bar shows the **percent done and the time left**, so you can see it is not stuck. On most PCs it takes **4-7 minutes**. At the end, a message says **Installed!** and our Telegram group opens in your browser.
-6. Start the game with your launcher (on Larp More Better: **Clean Launch OFF**) → **Settings → Language → Khmer** 🎉
+6. Start the game with your launcher (on Larp More Better: **Clean Launch OFF**; on Amer: **PLAY + MODS**; on Suspect: the **Classic** engine) → **Settings → Language → Khmer** 🎉
 **Windows warning?** If Windows shows "Windows protected your PC", click **More info → Run anyway**. This happens with any downloaded `.bat` file.
 
 ## ❌ Uninstall
 
 Close the game and your launcher, then double-click **`Uninstall Khmer.bat`** (it finds or asks for the same 2 folders). The game goes back to normal (Italian included). The mod loader (`vicerpf_mods.dll`) stays in the `mods` folder, because other mods may use it.
 
+To remove the Khmer later, double-click **`KhmerSub Uninstall.bat`** in your launcher's `mods` folder. It works even after you delete the ZIP. `Uninstall Khmer.bat` in the installer folder works too.
+
+បើចង់ដកភាសាខ្មែរចេញនៅពេលក្រោយ សូមចុចពីរដងលើ 'KhmerSub Uninstall.bat' នៅក្នុង folder mods របស់ launcher។ អ្នកនៅតែអាចប្រើវាបាន ទោះបីជាអ្នកបានលុប ZIP ហើយក៏ដោយ។ អ្នកក៏អាចប្រើ 'Uninstall Khmer.bat' នៅក្នុង folder កម្មវិធីដំឡើងបានដែរ។
+
 ## 🔄 Update from an older version
 
-**Easiest (V4.2.1 and newer, Vodka Launcher or Larp More Better):** close the game and your launcher, then double-click **`KhmerSub Update.bat`** in your launcher's `mods` folder. It checks GitHub for a newer version. If there is one, it asks you, downloads it, and installs it with the same folders. If not, it says you have the newest version. You need about 25 GB free for a short time.
+**Easiest (V4.2.1 and newer, any supported launcher):** close the game and your launcher, then double-click **`KhmerSub Update.bat`** in your launcher's `mods` folder. It checks GitHub for a newer version. If there is one, it asks you, downloads it, and installs it with the same folders. If not, it says you have the newest version. You need about 25 GB free for a short time.
 
-**New on Larp More Better?** Run **`Install Khmer.bat`** from the ZIP and choose your Larp More Better folder.
+**New launcher?** Run **`Install Khmer.bat`** from the ZIP and choose that launcher's folder.
 
 **Or by hand:** download the new ZIP and run its `Install Khmer.bat`. It replaces the old version by itself.
 
@@ -141,13 +151,24 @@ We have nothing to hide. **Scan it as much as you want:**
 
   In PowerShell: `Get-FileHash files\vicerpf\vicerpf.exe`
 
-> ℹ️ **The Larp More Better loader is not an official release.** `files\vicerpf_lmb\vicerpf_mods.dll` was built for KhmerSub from DarthPotato's open-source fix (loader v0.2.6 + pull request #1). Please don't ask DarthPotato or Ethan Aldrich for help with KhmerSub: report problems to us. Vodka Launcher still gets the official loader, unchanged. If an official loader is in your Larp `mods` folder, the installer replaces it and keeps a backup (`vicerpf_mods.dll.before-khmersub`). If it finds a loader it doesn't know, it asks you first.
+> ℹ️ **The Larp More Better loader is not an official release.** `files\vicerpf_lmb\vicerpf_mods.dll` was built for KhmerSub from DarthPotato's open-source fix (loader v0.2.6 + pull request #1). Please don't ask DarthPotato or Ethan Aldrich for help with KhmerSub: report problems to us. Vodka Launcher and Vodka Continued still get the official loader, unchanged. Amer and Suspect get the same fixed loader as Larp More Better. If an official loader is in one of those `mods` folders, the installer replaces it and keeps a backup (`vicerpf_mods.dll.before-khmersub`). If it finds a loader it doesn't know, it asks you first.
 >
 > SHA-256: `39190B3967BEC69647668C91B07DD0522635B200FFD734111493365D3E8DB585`
 
 Some antivirus programs flag **any** small tool that edits game files (a "false positive"). If yours does, check VirusTotal and read the scripts yourself. That's the best proof.
 
 ---
+
+## ✨ What's new in V5.5
+
+- **28,585 Khmer lines changed or improved** since V5.4.4, after a targeted contextual review covering meaning, natural Khmer, relationship pronouns, slang and translation errors.
+- **8 scene texts** now show the right meaning.
+- **3 more launchers:** the installer now recognises **Vodka Continued** (it follows its mods-folder setting), **Amer** and **Suspect (Classic engine)**, and asks you to close them before installing or updating. Each was tested in the game on one PC.
+- **Darner is not supported**, and Suspect's **Native** engine is not tested.
+- **Khmer installer popups:** the main installer popups now show Khmer first, then English, in a slightly bigger Khmer font.
+- **Uninstall button in the mods folder:** after installing, double-click **`KhmerSub Uninstall.bat`** in your launcher's `mods` folder. It works even after you delete the ZIP.
+- **Safer installs:** only one install can run at a time. If an install or uninstall is stopped half-way (window closed, PC off), the next run notices it and repairs it. If another mod in the same folder makes that unsafe, it stops and tells you what to do. The installer checks the finished game archives before it says "Installed!".
+- Vodka Launcher and Larp More Better install the same way as before; only the popups are new.
 
 ## ✨ What's new in V5.4.4
 
@@ -335,7 +356,7 @@ The translation is **understandable** and much better since V4.0, but not perfec
 - The game text doesn't say **who is talking to whom**, so in some lines the pronoun or the gender (អា / មី, បង / អូន) can still be wrong.
 - Some lines still use **បង / អូន** for the wrong person, or mix them with **ហ្អែង** in the same conversation. V5.0.1 fixes many of these; send a screenshot if you still see one.
 - **អញ** is sometimes used where **ខ្ញុំ** sounds better, for example when someone is calm or polite.
-- Larp More Better support is new and was tested on one PC only. If it doesn't work for you, tell us in Telegram.
+- Each launcher was tested on one PC only. If it doesn't work for you, tell us in Telegram.
 - Lines that never say a name may not follow the pronoun table yet.
 - Road signs, station boards and a few lines with no translation yet stay **English**.
 - The translation was made with help from **AI tools** (Gemini, guided by Claude) and checked by MonyX. Even the best AI is not perfect. It's a fan translation, not a professional one: slang, tone and pronouns can still be off in places.
@@ -356,7 +377,6 @@ Found a bad line? Open an **Issue** with a **screenshot** and what it should say
 | Who | What |
 |---|---|
 | **MonyX** | Khmer translation, testing and this mod |
-| **Noobie GMK** | The inspiration for this project |
 | **vicerpf** by **Ethan Aldrich** ([0x000NULL/vicerpf](https://github.com/0x000NULL/vicerpf)), MIT license | The tool that reads game archives and installs mods. Bundled unchanged in `files\vicerpf\`, with its `LICENSE` and `THIRD_PARTY_NOTICES.md` |
 | vicerpf's own credits: **forge9** (nineforge0), **bcpack-rs** (Ahmet Dedeler), **gta6x** (HolyRoses), all MIT | See `files\vicerpf\THIRD_PARTY_NOTICES.md` |
 | **DarthPotato** ([DarthPotato/vicerpf-modloader](https://github.com/DarthPotato/vicerpf-modloader)), MIT license | The fix that lets the mod loader work with Larp More Better. Thank you! Without it, Khmer would not show there |
@@ -365,6 +385,7 @@ Found a bad line? Open an **Issue** with a **screenshot** and what it should say
 | **Kantumruy Pro** font, © 2022 The Kantumruy Pro Project Authors ([googlefonts/kantumruy](https://github.com/googlefonts/kantumruy)), SIL Open Font License 1.1 | The Khmer letters. License in `files\licenses\KantumruyPro-OFL.txt` |
 | **Vodka Launcher** and its authors | Runs the game on PC. **Not included**: get it from its own official source |
 | **Larp More Better** and its authors | Runs the game on PC. **Not included**: get it from its own official source |
+| **Vodka Continued**, **Amer** and **Suspect** and their authors | Run the game on PC. **Not included**: get them only from their own official sources (beware of fake download sites) |
 | **Rockstar Games / Take-Two Interactive** | GTA VI. All game content belongs to them. This is an unofficial fan project. |
 
 If we missed your credit, open an Issue and we'll add it right away.
@@ -384,8 +405,8 @@ files\patches\           our font letters + start-up table changes (applied to Y
 files\mod_plan.txt       list of the mod's files
 files\vicerpf-mod.json   mod information for vicerpf
 files\update.ps1         the update checker (plain text)
-files\vicerpf\           vicerpf 0.7.0 (MIT) + its licenses (official mod loader, for Vodka Launcher)
-files\vicerpf_lmb\       fixed mod loader for Larp More Better (MIT, unofficial) + its LICENSE and THIRD_PARTY_NOTICES.md
+files\vicerpf\           vicerpf 0.7.0 (MIT) + its licenses (official mod loader, for Vodka Launcher / Vodka Continued)
+files\vicerpf_lmb\       fixed mod loader for Larp More Better / Amer / Suspect (MIT, unofficial) + its LICENSE and THIRD_PARTY_NOTICES.md
 files\licenses\          Kantumruy Pro font license
 ```
 
